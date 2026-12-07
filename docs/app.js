@@ -4,7 +4,8 @@ const SUPPORT = { boosty: '', patreon: '', itch: '' };
 // The promo video: a file beside the page (video: 'video/promo.mp4') OR a YouTube video id; both empty: "Video soon"
 const VIDEO = { file: '', youtube: '' };
 // Pictures of the feature cards, e.g. onion: 'img/onion.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
-const PICTURES = { onion: '', world: '', tune: '', mocap: '', plugins: '', functions: '' };
+// The order is the order on the page, the most important first (user, 2026-12-08: functions and own plugins, then presets…)
+const PICTURES = { functions: '', plugins: '', presets: '', tune: '', meshes: '', keys: '', export: '', onion: '' };
 
 // ═══════ Texts ═══════
 const TEXT = {
@@ -15,13 +16,15 @@ const TEXT = {
     step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
     step3: 'Export', step3Text: 'Spine 4.1 JSON for your game',
-    featTitle: 'What it does', newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
-    onion: ['Onion silhouettes over a range', 'Silhouettes of the whole character along a stretch of the timeline you drag with the mouse. The colour runs from red to green.'],
-    world: ['World curves in Graph', 'Faded curves behind the local ones show where a bone really is, with parents and constraints applied.'],
-    tune: ['Tune animation', 'Improves a whole animation: a wider, rounder path of a weapon or hand, smoother motion, a faster strike. Compare Before / After.'],
-    mocap: ['Motion capture from video', 'A new animation from a video of a person. Body parts are matched to your bones by their names.'],
-    plugins: ['AI plugins and particles', 'Describe a task to a chatbot and paste its answer back as a plugin. Particles are built in and become bones with keys.'],
-    functions: ['Functions instead of keys', 'A formula over time for rotate, translate, scale, shear or alpha. Bake it into ordinary keys when you need them.']
+    allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
+    functions: ['Functions instead of keys', 'Motion from a formula over time: rotate, translate, scale, shear, alpha. Follow another bone with a delay, tune it with sliders, or describe the rig to a chatbot and paste back ready formulas. Bake to keys, or let export bake it.'],
+    plugins: ['Your own plugins, written by AI', 'Describe a task, a chatbot writes the plugin. It gets its own panel with sliders, colours and presets, runs safely and undoes in one step. Particles come built in.'],
+    presets: ['Animation presets', 'Move the motion of one bone chain onto another and stretch it to any length. Save formulas as presets and reuse them in every project.'],
+    tune: ['Tune animation', 'Improves a whole animation: a wider, rounder path of a weapon or hand, smoother motion, a snappier strike. Compare before and after.'],
+    meshes: ['Meshes and pictures', 'Trace outlines and meshes for many pictures at once, clipping masks with holes, untangle vertices, move weights to any bone, quick-edit a picture.'],
+    keys: ['Keys and curves', 'Right-click a key and pick its curve from pictures; save your own curves for every project. On the timeline, the thicker the bar between two keys, the bigger the change. Reduce and Smooth remove extra keys and smooth the motion.'],
+    export: ['Export anywhere', 'Spine JSON with an atlas, a single web page that plays in any browser, MP4 or transparent WebM.'],
+    onion: ['Onion silhouettes over a range', 'Silhouettes of the whole character along a stretch of the timeline. It can follow the playhead; the colour runs from red to green.']
   },
   ru: {
     tagline: 'Бесплатный редактор для Spine 4.1 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
@@ -30,13 +33,15 @@ const TEXT = {
     step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
     step3: 'Экспортировать', step3Text: 'Spine 4.1 JSON для вашей игры',
-    featTitle: 'Что умеет', newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
-    onion: ['Onion: силуэты в отрезке', 'Силуэты всего персонажа в отрезке таймлайна, который тянется мышью. Цвет идёт от красного к зелёному.'],
-    world: ['Мировые кривые в Graph', 'Бледные кривые за локальными показывают, где кость на самом деле: с родителями и констрейнтами.'],
-    tune: ['Tune animation', 'Улучшает анимацию целиком: путь оружия или руки шире и круглее, движение плавнее, удар быстрее. Сравнение Before / After.'],
-    mocap: ['Захват движения из видео', 'Новая анимация из видео с человеком. Части тела подбираются к вашим костям по именам.'],
-    plugins: ['Плагины от нейросети и частицы', 'Опишите задачу чат-боту и вставьте его ответ как плагин. Частицы встроены и становятся костями с ключами.'],
-    functions: ['Формулы вместо ключей', 'Формула от времени для rotate, translate, scale, shear или alpha. Когда нужно, запекается в обычные ключи.']
+    allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
+    functions: ['Формулы вместо ключей', 'Движение формулой от времени: rotate, translate, scale, shear, alpha. Следование за другой костью с задержкой, ползунки — или опишите риг чат-боту и вставьте готовые формулы. Запекание в ключи вручную или при экспорте.'],
+    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин. У него своя панель с ползунками, цветами и пресетами, он работает безопасно и отменяется одним шагом. Частицы встроены.'],
+    presets: ['Пресеты анимации', 'Движение одной цепочки костей переносится на другую и растягивается на нужную длину. Формулы сохраняются пресетами для всех проектов.'],
+    tune: ['Tune animation', 'Улучшает анимацию целиком: путь оружия или руки шире и круглее, движение плавнее, удар резче. Сравнение «до» и «после».'],
+    meshes: ['Меши и картинки', 'Контуры и меши сразу для многих картинок, маски клиппинга с дырками, распутывание вершин, перенос весов на любую кость, быстрая правка картинки.'],
+    keys: ['Ключи и кривые', 'Правый клик по ключу — и форма кривой выбирается по картинкам; свои кривые сохраняются для всех проектов. На таймлайне чем толще полоса между ключами, тем сильнее меняется значение. Reduce и Smooth убирают лишние ключи и сглаживают движение.'],
+    export: ['Экспорт куда угодно', 'Spine JSON с атласом, одна веб-страница, которая играет в любом браузере, MP4 и прозрачный WebM.'],
+    onion: ['Onion: силуэты в отрезке', 'Силуэты всего персонажа в отрезке таймлайна. Отрезок может идти за ползунком, цвет идёт от красного к зелёному.']
   }
 };
 
@@ -45,7 +50,24 @@ const bone = (x, y, len, a, color, op = 1) =>
   `<g transform="translate(${x} ${y}) rotate(${a})" opacity="${op}"><path d="M0 0L10-7L${len} 0L10 7Z" fill="${color}"/><circle r="5" fill="#23262b" stroke="${color}" stroke-width="2.5"/></g>`;
 const curve = (d, color, w = 3, extra = '') => `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" ${extra}/>`;
 const dot = (x, y, r, color, op = 1) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${op}"/>`;
+const MESH_P = [[60, 40], [150, 25], [250, 45], [280, 120], [200, 160], [90, 150], [40, 100], [150, 90], [210, 95], [110, 100]];
+const MESH_T = [[0, 1, 9], [1, 7, 9], [1, 2, 7], [2, 8, 7], [2, 3, 8], [3, 4, 8], [4, 7, 8], [4, 5, 9], [4, 9, 7], [5, 6, 9], [6, 0, 9]];
+// six small curve tiles: [x1, y1, x2, y2] of a Bezier from the bottom left to the top right of a 75×60 box (null: stepped)
+const TILES = [[30, 60, 45, 0], [0, 60, 75, 0], [60, 60, 15, 0], [25, 35, 50, 25], [40, 80, 35, -20], null];
 const DRAWINGS = {
+  presets: bone(48, 140, 48, -70, '#9aa3ad') + bone(64, 95, 44, -20, '#9aa3ad') + bone(105, 80, 36, 20, '#9aa3ad') +
+    curve('M140 92H182M172 82L182 92L172 102', '#ff6524') +
+    bone(210, 140, 48, -70, '#ff6524') + bone(226, 95, 44, -20, '#ff2e88') + bone(267, 80, 36, 20, '#8b5cff'),
+  meshes: MESH_T.map(t => `<path d="M${t.map(i => MESH_P[i].join(' ')).join('L')}Z" fill="#ff6524" fill-opacity=".08" stroke="#9aa3ad" stroke-width="1.5"/>`).join('') +
+    MESH_P.map((p, i) => dot(p[0], p[1], 4.5, i > 6 ? '#ff6524' : '#36d6e7')).join(''),
+  keys: TILES.map((c, i) => {
+    const x = 30 + (i % 3) * 95, y = 25 + Math.floor(i / 3) * 80, on = i === 0, col = on ? '#ff6524' : '#9aa3ad';
+    const d = c ? `M${x} ${y + 60}C${x + c[0]} ${y + c[1]} ${x + c[2]} ${y + c[3]} ${x + 75} ${y}` : `M${x} ${y + 60}H${x + 40}V${y}H${x + 75}`;
+    return `<rect x="${x - 8}" y="${y - 8}" width="91" height="76" rx="8" fill="none" stroke="${on ? '#ff6524' : '#444a54'}" stroke-width="2"/>` + curve(d, col, 2.5);
+  }).join(''),
+  export: '<rect x="40" y="30" width="110" height="130" rx="10" fill="none" stroke="#9aa3ad" stroke-width="2.5"/>' +
+    '<text x="66" y="104" fill="#9aa3ad" font-family="Consolas,monospace" font-size="24">{ }</text>' + curve('M170 95H205M195 85L205 95L195 105', '#ff6524') +
+    '<rect x="220" y="45" width="80" height="100" rx="10" fill="#ff6524" fill-opacity=".12" stroke="#ff6524" stroke-width="2.5"/><path d="M250 75L278 95L250 115Z" fill="#ff6524"/>',
   onion: ['#ff4d4d', '#ff8a3d', '#ffc53d', '#b5d63d', '#3fb950'].map((c, i) =>
     bone(76 + i * 40, 134, 82, -128 + i * 22, c, .35 + i * .16) + bone(76 + i * 40, 134, 56, -40 - i * 6, c, .2 + i * .12)).join(''),
   world: curve('M20 130C80 130 100 55 160 55S250 120 300 100', '#9aa3ad', 7, 'opacity=".28"') +
