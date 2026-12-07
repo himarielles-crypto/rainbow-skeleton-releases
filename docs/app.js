@@ -3,9 +3,11 @@
 const SUPPORT = { boosty: '', patreon: '', itch: '' };
 // The promo video: a file beside the page (video: 'video/promo.mp4') OR a YouTube video id; both empty: "Video soon"
 const VIDEO = { file: '', youtube: '' };
-// Pictures of the feature cards, e.g. onion: 'img/onion.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
-// The order is the order on the page, the most important first (user, 2026-12-08: functions and own plugins, then presets…)
-const PICTURES = { functions: '', plugins: '', presets: '', tune: '', meshes: '', keys: '', export: '', onion: '' };
+// Pictures of the feature cards, e.g. rig: 'img/rig.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
+// The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
+const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
+// "Handy in everyday work" under the cards: the keys of its lines in TEXT
+const SMALL = ['smallKey', 'smallMorph', 'smallSoft', 'smallAlpha', 'smallColour', 'smallCurves', 'smallOnion', 'smallWorld'];
 
 // ═══════ Texts ═══════
 const TEXT = {
@@ -17,14 +19,23 @@ const TEXT = {
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
     step3: 'Export', step3Text: 'Spine 4.1 JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
-    functions: ['Functions instead of keys', 'Motion from a formula over time: rotate, translate, scale, shear, alpha. Follow another bone with a delay, tune it with sliders, or describe the rig to a chatbot and paste back ready formulas. Bake to keys, or let export bake it.'],
-    plugins: ['Your own plugins, written by AI', 'Describe a task, a chatbot writes the plugin. It gets its own panel with sliders, colours and presets, runs safely and undoes in one step. Particles come built in.'],
-    presets: ['Animation presets', 'Move the motion of one bone chain onto another and stretch it to any length. Save formulas as presets and reuse them in every project.'],
-    tune: ['Tune animation', 'Improves a whole animation: a wider, rounder path of a weapon or hand, smoother motion, a snappier strike. Compare before and after.'],
-    meshes: ['Meshes and pictures', 'Trace outlines and meshes for many pictures at once, clipping masks with holes, untangle vertices, move weights to any bone, quick-edit a picture.'],
-    keys: ['Keys and curves', 'Right-click a key and pick its curve from pictures; save your own curves for every project. On the timeline, the thicker the bar between two keys, the bigger the change. Reduce and Smooth remove extra keys and smooth the motion.'],
-    export: ['Export anywhere', 'Spine JSON with an atlas, a single web page that plays in any browser, MP4 or transparent WebM.'],
-    onion: ['Onion silhouettes over a range', 'Silhouettes of the whole character along a stretch of the timeline. It can follow the playhead; the colour runs from red to green.']
+    plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own panel. It runs in a sandbox and undoes in one step. Particles are built in.'],
+    functions: ['Formulas instead of keys', 'Sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it to keys.'],
+    aianim: ['Animation from words or video', 'A new animation without keying by hand. Describe it to a chatbot and its answer becomes keys, or take the motion from a video of a person.'],
+    transfer: ['Move motion around', 'Put the motion of one bone chain onto another. Import a skeleton with its animations, or only the animations you pick. Copy a whole bone branch.'],
+    smooth: ['Smooth and lighten an animation', 'Smooth evens out the motion, Reduce keys removes extra keys and keeps the shape of the curves, so the animation gets lighter for the game. Tune makes a swing wider and a hit snappier.'],
+    rig: ['Rig fast with the mouse', 'Set the rotation and length of a bone in one drag, bend a knee while its ends stay, close a gap in a knee with one button.'],
+    images: ['Pictures right in the editor', 'Paint and fix pictures without leaving the editor, or in your own program with the skeleton updating by itself. Outlines and meshes for many pictures at once, clipping masks from a picture.'],
+    export: ['Show your animation anywhere', 'One .html file that plays in any browser: send it to a client or the team. MP4 and transparent WebM too.'],
+    smallTitle: 'Handy in everyday work',
+    smallKey: 'Put and remove keys with a double click.',
+    smallMorph: 'The timeline and the graph switch with a smooth transition.',
+    smallSoft: 'Soft selection of vertices right under Alt.',
+    smallAlpha: 'Change the alpha by moving the mouse across the colour swatch — the key is set for you.',
+    smallColour: 'Change the colour of several keys at once.',
+    smallCurves: 'Ready-made and your own curves right in the right-click menu of a key.',
+    smallOnion: 'Onion skin only on a chosen stretch of the timeline.',
+    smallWorld: 'Graph shows where a bone really is.'
   },
   ru: {
     tagline: 'Бесплатный редактор для Spine 4.1 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
@@ -34,14 +45,23 @@ const TEXT = {
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
     step3: 'Экспортировать', step3Text: 'Spine 4.1 JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
-    functions: ['Формулы вместо ключей', 'Движение формулой от времени: rotate, translate, scale, shear, alpha. Следование за другой костью с задержкой, ползунки — или опишите риг чат-боту и вставьте готовые формулы. Запекание в ключи вручную или при экспорте.'],
-    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин. У него своя панель с ползунками, цветами и пресетами, он работает безопасно и отменяется одним шагом. Частицы встроены.'],
-    presets: ['Пресеты анимации', 'Движение одной цепочки костей переносится на другую и растягивается на нужную длину. Формулы сохраняются пресетами для всех проектов.'],
-    tune: ['Tune animation', 'Улучшает анимацию целиком: путь оружия или руки шире и круглее, движение плавнее, удар резче. Сравнение «до» и «после».'],
-    meshes: ['Меши и картинки', 'Контуры и меши сразу для многих картинок, маски клиппинга с дырками, распутывание вершин, перенос весов на любую кость, быстрая правка картинки.'],
-    keys: ['Ключи и кривые', 'Правый клик по ключу — и форма кривой выбирается по картинкам; свои кривые сохраняются для всех проектов. На таймлайне чем толще полоса между ключами, тем сильнее меняется значение. Reduce и Smooth убирают лишние ключи и сглаживают движение.'],
-    export: ['Экспорт куда угодно', 'Spine JSON с атласом, одна веб-страница, которая играет в любом браузере, MP4 и прозрачный WebM.'],
-    onion: ['Onion: силуэты в отрезке', 'Силуэты всего персонажа в отрезке таймлайна. Отрезок может идти за ползунком, цвет идёт от красного к зелёному.']
+    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью. Он работает в песочнице и отменяется одним шагом. Частицы встроены.'],
+    functions: ['Формулы вместо ключей', 'Качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в ключи.'],
+    aianim: ['Анимация по описанию или из видео', 'Новая анимация без расстановки ключей вручную. Опишите её чат-боту, и ответ станет ключами, или возьмите движение из видео с человеком.'],
+    transfer: ['Перенос движения', 'Движение одной цепочки костей переносится на другую. Скелет импортируется вместе с анимациями или только выбранные анимации. Ветвь костей копируется целиком.'],
+    smooth: ['Сглаживание и облегчение анимации', 'Smooth сглаживает движение, Reduce keys убирает лишние ключи и сохраняет форму кривых — анимация становится легче для игры. Tune делает замах шире, а удар резче.'],
+    rig: ['Быстрый риг мышью', 'Поворот и длина кости задаются одним движением, колено сгибается, а концы остаются на месте, зазор в колене убирается одной кнопкой.'],
+    images: ['Картинки прямо в редакторе', 'Картинки рисуются и правятся, не выходя из редактора, или в своей программе — скелет обновляется сам. Контуры и меши сразу для многих картинок, маски клиппинга по картинке.'],
+    export: ['Покажите анимацию где угодно', 'Один файл .html, который играет в любом браузере: отправьте заказчику или команде. А ещё MP4 и прозрачный WebM.'],
+    smallTitle: 'Удобно в работе',
+    smallKey: 'Ключи ставятся и убираются двойным кликом.',
+    smallMorph: 'Таймлайн и график переключаются плавным переходом.',
+    smallSoft: 'Мягкое выделение вершин — прямо на Alt.',
+    smallAlpha: 'Прозрачность меняется движением мыши по образцу цвета — ключ ставится сам.',
+    smallColour: 'Цвет нескольких ключей меняется сразу.',
+    smallCurves: 'Готовые и свои кривые прямо в меню по правому клику на ключе.',
+    smallOnion: 'Onion только на выбранном отрезке таймлайна.',
+    smallWorld: 'Graph показывает, где кость на самом деле.'
   }
 };
 
@@ -52,40 +72,36 @@ const curve = (d, color, w = 3, extra = '') => `<path d="${d}" fill="none" strok
 const dot = (x, y, r, color, op = 1) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${op}"/>`;
 const MESH_P = [[60, 40], [150, 25], [250, 45], [280, 120], [200, 160], [90, 150], [40, 100], [150, 90], [210, 95], [110, 100]];
 const MESH_T = [[0, 1, 9], [1, 7, 9], [1, 2, 7], [2, 8, 7], [2, 3, 8], [3, 4, 8], [4, 7, 8], [4, 5, 9], [4, 9, 7], [5, 6, 9], [6, 0, 9]];
-// six small curve tiles: [x1, y1, x2, y2] of a Bezier from the bottom left to the top right of a 75×60 box (null: stepped)
-const TILES = [[30, 60, 45, 0], [0, 60, 75, 0], [60, 60, 15, 0], [25, 35, 50, 25], [40, 80, 35, -20], null];
+const pointer = (x, y) => `<path d="M${x} ${y}v26l7-6 5 11 6-3-5-10h9z" fill="#fff" stroke="#23262b" stroke-width="1.5"/>`;
 const DRAWINGS = {
-  presets: bone(48, 140, 48, -70, '#9aa3ad') + bone(64, 95, 44, -20, '#9aa3ad') + bone(105, 80, 36, 20, '#9aa3ad') +
+  transfer: bone(48, 140, 48, -70, '#9aa3ad') + bone(64, 95, 44, -20, '#9aa3ad') + bone(105, 80, 36, 20, '#9aa3ad') +
     curve('M140 92H182M172 82L182 92L172 102', '#ff6524') +
     bone(210, 140, 48, -70, '#ff6524') + bone(226, 95, 44, -20, '#ff2e88') + bone(267, 80, 36, 20, '#8b5cff'),
-  meshes: MESH_T.map(t => `<path d="M${t.map(i => MESH_P[i].join(' ')).join('L')}Z" fill="#ff6524" fill-opacity=".08" stroke="#9aa3ad" stroke-width="1.5"/>`).join('') +
-    MESH_P.map((p, i) => dot(p[0], p[1], 4.5, i > 6 ? '#ff6524' : '#36d6e7')).join(''),
-  keys: TILES.map((c, i) => {
-    const x = 30 + (i % 3) * 95, y = 25 + Math.floor(i / 3) * 80, on = i === 0, col = on ? '#ff6524' : '#9aa3ad';
-    const d = c ? `M${x} ${y + 60}C${x + c[0]} ${y + c[1]} ${x + c[2]} ${y + c[3]} ${x + 75} ${y}` : `M${x} ${y + 60}H${x + 40}V${y}H${x + 75}`;
-    return `<rect x="${x - 8}" y="${y - 8}" width="91" height="76" rx="8" fill="none" stroke="${on ? '#ff6524' : '#444a54'}" stroke-width="2"/>` + curve(d, col, 2.5);
-  }).join(''),
+  images: MESH_T.map(t => `<path d="M${t.map(i => MESH_P[i].join(' ')).join('L')}Z" fill="#ff6524" fill-opacity=".08" stroke="#9aa3ad" stroke-width="1.5"/>`).join('') +
+    MESH_P.map((p, i) => dot(p[0], p[1], 4.5, i > 6 ? '#ff6524' : '#36d6e7')).join('') +
+    '<path d="M232 150l8-24 40-62 16 10-40 62z" fill="#8b5cff"/><path d="M232 150l8-24 16 10z" fill="#ff2e88"/>',
   export: '<rect x="40" y="30" width="110" height="130" rx="10" fill="none" stroke="#9aa3ad" stroke-width="2.5"/>' +
     '<text x="66" y="104" fill="#9aa3ad" font-family="Consolas,monospace" font-size="24">{ }</text>' + curve('M170 95H205M195 85L205 95L195 105', '#ff6524') +
     '<rect x="220" y="45" width="80" height="100" rx="10" fill="#ff6524" fill-opacity=".12" stroke="#ff6524" stroke-width="2.5"/><path d="M250 75L278 95L250 115Z" fill="#ff6524"/>',
-  onion: ['#ff4d4d', '#ff8a3d', '#ffc53d', '#b5d63d', '#3fb950'].map((c, i) =>
-    bone(76 + i * 40, 134, 82, -128 + i * 22, c, .35 + i * .16) + bone(76 + i * 40, 134, 56, -40 - i * 6, c, .2 + i * .12)).join(''),
-  world: curve('M20 130C80 130 100 55 160 55S250 120 300 100', '#9aa3ad', 7, 'opacity=".28"') +
-    curve('M20 100C70 40 120 40 160 90S250 150 300 50', '#ff6524') +
-    [[20, 100], [160, 90], [300, 50]].map(p => `<rect x="${p[0] - 5}" y="${p[1] - 5}" width="10" height="10" transform="rotate(45 ${p[0]} ${p[1]})" fill="#36d6e7"/>`).join(''),
-  tune: curve('M60 140L120 70L215 55L265 125', '#9aa3ad', 2, 'stroke-dasharray="5 7"') +
+  rig: curve('M70 40L130 150L250 140', '#9aa3ad', 2, 'stroke-dasharray="5 7"') +
+    bone(70, 40, 106, 38, '#ff6524') + bone(153, 105, 103, 20, '#8b5cff') + dot(256, 140, 6, '#36d6e7') + pointer(155, 108),
+  smooth: curve('M60 140L120 70L215 55L265 125', '#9aa3ad', 2, 'stroke-dasharray="5 7"') +
     curve('M60 140C70 20 250 0 265 125', '#ff6524', 4) + bone(160, 150, 92, -62, '#c8ccd2') + dot(60, 140, 6, '#36d6e7') + dot(265, 125, 6, '#36d6e7'),
-  mocap: `<rect x="28" y="30" width="110" height="120" rx="10" fill="none" stroke="#444a54" stroke-width="2"/>` +
-    curve('M83 70V108M83 80L58 100M83 80L110 62M83 108L64 138M83 108L106 136', '#9aa3ad', 5) + dot(83, 58, 10, '#9aa3ad') +
-    curve('M152 90H180M172 82L180 90L172 98', '#ff6524') +
-    bone(237, 108, 38, -90, '#ff6524') + bone(237, 78, 36, 142, '#ff2e88') + bone(237, 78, 40, -32, '#ff2e88') + bone(237, 108, 38, 123, '#8b5cff') + bone(237, 108, 38, 54, '#8b5cff') + dot(237, 54, 10, '#c8ccd2'),
   plugins: Array.from({ length: 34 }, (_, i) => {
     const t = i / 34, a = -Math.PI / 2 + Math.sin(i * 12.9) * .9, d = 20 + t * 110;
     return dot((160 + Math.cos(a) * d).toFixed(1), (152 + Math.sin(a) * d).toFixed(1), (6 - t * 4).toFixed(1), ['#ff6524', '#ff2e88', '#8b5cff'][i % 3], (1 - t * .6).toFixed(2));
   }).join('') + dot(160, 154, 9, '#fff'),
   functions: curve('M20 92Q45 20 70 92T120 92T170 92T220 92T270 92T320 92', '#8b5cff', 3) +
     curve('M20 92Q45 52 70 92T120 92T170 92T220 92T270 92T320 92', '#ff6524', 3, 'opacity=".7"') +
-    '<text x="24" y="156" fill="#9aa3ad" font-family="Consolas,monospace" font-size="17">rot = sin(t * 6) * amp</text>'
+    '<text x="24" y="156" fill="#9aa3ad" font-family="Consolas,monospace" font-size="17">rot = sin(t * 6) * amp</text>',
+  // words in a speech bubble, or a video frame with a person, become a pose of bones
+  aianim: '<path d="M34 20h94a10 10 0 0 1 10 10v34a10 10 0 0 1-10 10H74L58 90V74H34a10 10 0 0 1-10-10V30a10 10 0 0 1 10-10z" fill="none" stroke="#9aa3ad" stroke-width="2.5" stroke-linejoin="round"/>' +
+    curve('M40 36H120M40 48H104M40 60H86', '#9aa3ad', 5, 'opacity=".5"') +
+    '<rect x="24" y="102" width="114" height="62" rx="8" fill="none" stroke="#9aa3ad" stroke-width="2.5"/><path d="M40 121L58 133L40 145Z" fill="#9aa3ad" opacity=".6"/>' +
+    dot(98, 117, 6, '#c8ccd2') + curve('M98 125V141M98 128L84 136M98 128L113 118M98 141L88 156M98 141L109 156', '#c8ccd2', 3.5) +
+    curve('M156 47Q184 50 192 74M180 70L192 74L194 61M156 133Q184 130 192 106M180 110L192 106L194 119', '#ff6524') +
+    bone(254, 112, 42, -96, '#ff6524') + bone(250, 78, 40, -150, '#ff2e88') + bone(216, 58, 34, -62, '#ff2e88') +
+    bone(254, 112, 42, 116, '#8b5cff') + bone(254, 112, 42, 62, '#8b5cff') + dot(262, 52, 11, '#c8ccd2')
 };
 
 const $ = (s) => document.querySelector(s);
@@ -111,6 +127,10 @@ function renderCards() {
   }));
 }
 
+function renderSmall() {
+  $('#small').replaceChildren(...SMALL.map((key) => el('li', '', TEXT[lang][key])));
+}
+
 function renderVersion() {
   if (!release) return;
   const mb = release.size ? ` · ${Math.round(release.size / 1048576)} ${TEXT[lang].mb}` : '';
@@ -134,7 +154,7 @@ function setLang(next, remember) {
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-i18n]').forEach((e) => { e.textContent = TEXT[lang][e.dataset.i18n]; });
   document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-  renderCards(); renderVersion(); renderNews();
+  renderCards(); renderSmall(); renderVersion(); renderNews();
   if (remember) try { localStorage.setItem('rs-home-lang', lang); } catch (e) { /* not remembered */ }
 }
 
