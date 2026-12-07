@@ -2,12 +2,12 @@
 const TEXT = {
   en: {
     back: '← Home page', title: 'Feature list', licence: 'Licence', failed: 'The list could not be loaded.',
-    intro: 'What Rainbow Skeleton adds to or does differently from Spine. Each line: name, what it does, where it is in the program.',
+    intro: 'Main features, handy in work, details. Mostly what Rainbow Skeleton adds to Spine or does differently. Each line: name, what it does, where it is in the program.',
     checked: ' Compared with the Spine User Guide as of '
   },
   ru: {
     back: '← На главную', title: 'Список возможностей', licence: 'Лицензия', failed: 'Не удалось загрузить список.',
-    intro: 'Что Rainbow Skeleton добавляет к Spine или делает иначе. В строке: название, что делает, где в программе.',
+    intro: 'Главное, удобно в работе, подробности. В основном то, что Rainbow Skeleton добавляет к Spine или делает иначе. В строке: название, что делает, где в программе.',
     checked: ' Сверено с Spine User Guide на '
   }
 };
@@ -42,17 +42,34 @@ function render() {
   const t = TEXT[lang];
   $('#intro').textContent = failed ? t.failed : t.intro + (data && data.checked ? t.checked + data.checked + '.' : '');
   if (!data) return;
-  $('#contents').replaceChildren(...data.sections.map((s, i) => {
-    const li = el('li'), a = el('a', '', s[lang]);
-    a.href = '#s' + (i + 1);
-    li.append(a);
-    return li;
+  const link = (id, text) => {
+    const a = el('a', '', text);
+    a.href = '#' + id;
+    return a;
+  };
+  // contents: a column per tier with its groups
+  $('#contents').replaceChildren(...data.tiers.map((tier) => {
+    const box = el('div'), list = el('ul');
+    list.append(...tier.groups.filter((g) => g[lang]).map((g) => {
+      const li = el('li');
+      li.append(link(g.id, g[lang]));
+      return li;
+    }));
+    box.append(link(tier.id, tier[lang]), list);
+    return box;
   }));
-  $('#list').replaceChildren(...data.sections.map((s, i) => {
-    const box = el('section'), list = el('ul');
-    box.id = 's' + (i + 1);
-    list.append(...s.items.map(row));
-    box.append(el('h2', '', s[lang]), list);
+  $('#list').replaceChildren(...data.tiers.map((tier) => {
+    const box = el('section');
+    box.id = tier.id;
+    box.append(el('h2', '', tier[lang]));
+    for (const g of tier.groups) {
+      const part = el('div', 'group'), list = el('ul');
+      part.id = g.id;
+      if (g[lang]) part.append(el('h3', '', g[lang]));
+      list.append(...g.items.map(row));
+      part.append(list);
+      box.append(part);
+    }
     return box;
   }));
 }
