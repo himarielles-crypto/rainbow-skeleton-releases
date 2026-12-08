@@ -578,6 +578,18 @@
       },
       {
        "ru": {
+        "name": "Распутывание меша",
+        "text": "распутывает меш",
+        "where": "Properties меша, Animate"
+       },
+       "en": {
+        "name": "Untangle a mesh",
+        "text": "untangles a mesh",
+        "where": "mesh Properties, Animate"
+       }
+      },
+      {
+       "ru": {
         "name": "Adjust шире",
         "text": "ещё Deform, порядок рисования, цвет (в Spine описаны только кости)",
         "where": "Alt+Z"
@@ -760,18 +772,6 @@
      "en": "Meshes, weights and images",
      "ru": "Меши, веса и картинки",
      "items": [
-      {
-       "ru": {
-        "name": "Untangle…",
-        "text": "распутывает вершины, сохраняя сплющенность меша",
-        "where": "Properties меша, Animate"
-       },
-       "en": {
-        "name": "Untangle…",
-        "text": "untangles vertices and keeps the mesh as flattened as it is",
-        "where": "mesh Properties, Animate"
-       }
-      },
       {
        "ru": {
         "name": "Split edges",
