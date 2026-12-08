@@ -7,14 +7,14 @@ const VIDEO = { file: '', youtube: '' };
 // The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
 const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
 // "Handy in everyday work" under the cards: the keys of its lines in TEXT
-const SMALL = ['smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallKey', 'smallCurves', 'smallWorld', 'smallOnion', 'smallBranch', 'smallClip'];
+const SMALL = ['smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallKey', 'smallCurves', 'smallWorld', 'smallOnion', 'smallBranch', 'smallClip', 'smallUntangle'];
 
 // ═══════ Texts ═══════
 const TEXT = {
   en: {
     tagline: 'Free editor for Spine 4.1 and 3.8 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
     filesTitle: 'Works with your files',
-    filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before.',
+    filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before. With your Spine installed, .spine projects open and save through it (Spine CLI).',
     step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
     step3: 'Export', step3Text: 'Spine JSON for your game',
@@ -38,12 +38,13 @@ const TEXT = {
     smallWorld: 'Graph shows the world position of a bone.',
     smallOnion: 'Static onion skin for a chosen stretch of the animation.',
     smallBranch: 'Copy a whole bone branch together with its constraints.',
-    smallClip: 'Auto clipping with holes.'
+    smallClip: 'Auto clipping with holes.',
+    smallUntangle: 'Untangle a mesh.'
   },
   ru: {
     tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
     filesTitle: 'Работает с вашими файлами',
-    filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде.',
+    filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде. Если у вас установлен Spine, проекты .spine открываются и сохраняются через него (Spine CLI).',
     step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
     step3: 'Экспортировать', step3Text: 'Spine JSON для вашей игры',
@@ -67,7 +68,8 @@ const TEXT = {
     smallWorld: 'Graph показывает, где мировые координаты кости.',
     smallOnion: 'Статичный Onion skin для выбранного фрагмента анимации.',
     smallBranch: 'Ветвь костей копируется целиком вместе с констрейнтами.',
-    smallClip: 'Автоклиппинг с отверстиями.'
+    smallClip: 'Автоклиппинг с отверстиями.',
+    smallUntangle: 'Распутывание меша.'
   }
 };
 
