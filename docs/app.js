@@ -12,7 +12,7 @@ const SMALL = ['smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColou
 // ═══════ Texts ═══════
 const TEXT = {
   en: {
-    tagline: 'Free editor for Spine 4.1 and 3.8 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
+    tagline: 'Free animation editor for Spine runtimes', download: 'Download for Windows', videoSoon: 'Video soon',
     filesTitle: 'Works with your files',
     filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before. With your Spine installed, .spine projects open and save through it (Spine CLI).',
     step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
@@ -42,7 +42,7 @@ const TEXT = {
     smallUntangle: 'Untangle a mesh.'
   },
   ru: {
-    tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
+    tagline: 'Бесплатный редактор анимации для Spine-рантаймов', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
     filesTitle: 'Работает с вашими файлами',
     filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде. Если у вас установлен Spine, проекты .spine открываются и сохраняются через него (Spine CLI).',
     step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
