@@ -7,7 +7,7 @@ const VIDEO = { file: '', youtube: '' };
 // The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
 const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
 // "Handy in everyday work" under the cards: the keys of its lines in TEXT
-const SMALL = ['smallKey', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallCurves', 'smallWorld', 'smallOnion', 'smallBranch', 'smallClip'];
+const SMALL = ['smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallKey', 'smallCurves', 'smallWorld', 'smallOnion', 'smallBranch', 'smallClip'];
 
 // ═══════ Texts ═══════
 const TEXT = {
@@ -19,15 +19,16 @@ const TEXT = {
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
     step3: 'Export', step3Text: 'Spine 4.1 JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
-    plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own panel. For example, a particle plugin.'],
+    plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own settings panel. For example, a particle plugin.'],
     functions: ['Parametric animation', 'Copy the skeleton data into a chatbot and paste back its formulas for a simple motion, or write the formulas yourself: sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it into optimized keys.'],
     aianim: ['Animation from words or video', 'Describe an animation to a chatbot and its answer becomes keys, or use motion capture for a rough draft.'],
-    transfer: ['Move motion around', 'Animation presets: put the motion of one bone chain onto another.'],
-    smooth: ['Smooth and improve an animation', 'Smooth evens out the motion, Tune makes a swing wider and a hit snappier.'],
+    transfer: ['Move motion around', 'Animation presets: save the motion of one bone chain and put it onto another.'],
+    smooth: ['Smooth and improve an animation', 'Smooth evens out the motion and optimizes the keys, Tune makes a swing wider and a hit snappier.'],
     rig: ['Rig fast with the mouse', 'Set the rotation and length of a bone in one drag, bend a knee while its ends stay.'],
     images: ['Pictures right in the editor', 'Paint and fix pictures without leaving the editor.'],
     export: ['Show your animation anywhere', 'One .html file with all animations that plays on any device: send it to a client or the team.'],
     smallTitle: 'Handy in everyday work',
+    smallBars: 'The timeline shows how transform keys change, attachment switches and colour.',
     smallKey: 'Put and remove keys with a double click.',
     smallMorph: 'The timeline and the graph switch with a smooth transition.',
     smallAlpha: 'Change the alpha by swiping the mouse across the colour swatch — the key is set for you.',
@@ -47,15 +48,16 @@ const TEXT = {
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
     step3: 'Экспортировать', step3Text: 'Spine 4.1 JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
-    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью. Например, плагин частиц.'],
+    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью настроек. Например, плагин частиц.'],
     functions: ['Параметрическая анимация', 'Скопируйте данные скелета в чат-бот и вставьте его формулы для простого движения, либо напишите формулы сами: качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в оптимизированные ключи.'],
     aianim: ['Анимация по описанию или из видео', 'Опишите анимацию чат-боту, и ответ станет ключами, или сделайте motion capture для наброска анимации.'],
-    transfer: ['Перенос движения', 'Анимационные пресеты: движение одной цепочки костей переносится на другую.'],
-    smooth: ['Сглаживание и улучшение анимации', 'Smooth сглаживает движение, Tune делает замах шире, а удар резче.'],
+    transfer: ['Перенос движения', 'Анимационные пресеты: движение одной цепочки костей можно сохранить и перенести на другую.'],
+    smooth: ['Сглаживание и улучшение анимации', 'Smooth сглаживает движение и оптимизирует ключи, Tune делает замах шире, а удар резче.'],
     rig: ['Быстрый риг мышью', 'Поворот и длина кости задаются одним движением, колено сгибается, а концы остаются на месте.'],
     images: ['Картинки прямо в редакторе', 'Картинки рисуются и правятся, не выходя из редактора.'],
     export: ['Покажите анимацию где угодно', 'Один файл .html на все анимации, который играет на любом устройстве: отправьте заказчику или команде.'],
     smallTitle: 'Удобно в работе',
+    smallBars: 'На таймлайне видны изменения ключей трансформации, переключения аттачментов и цвета.',
     smallKey: 'Ключи ставятся и убираются двойным кликом.',
     smallMorph: 'Таймлайн и график переключаются плавным переходом.',
     smallAlpha: 'Прозрачность меняется свайпом мыши по семплу цвета — ключ ставится сам.',
