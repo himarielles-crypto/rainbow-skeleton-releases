@@ -2,6 +2,19 @@
   {
     "date": "2026-12-08",
     "en": [
+      "Import skeleton: its root becomes a bone named after it, no second root",
+      "Import skeleton: a short suffix only on clashing names, or on all names",
+      "Import skeleton: a ? button opens its help"
+    ],
+    "ru": [
+      "Import skeleton: корень становится костью с именем скелета, второго корня нет",
+      "Import skeleton: короткий суффикс только у совпавших имён или у всех",
+      "Import skeleton: кнопка ? открывает справку окна"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "en": [
       "Fix: a new parent no longer shrinks or mirrors sheared bones",
       "Duplicate: the copied slots go in one block above the originals, clipping works"
     ],
@@ -17,15 +30,6 @@
     ],
     "ru": [
       "Keys: пунктир до первого ключа показывает, что ключ меняет позу Setup"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "en": [
-      "No sign-in: the program is free for everyone"
-    ],
-    "ru": [
-      "Без входа: программа свободна для всех"
     ]
   }
 ]
