@@ -51,8 +51,8 @@
     },
     {
      "id": "functions",
-     "en": "Formulas instead of keys",
-     "ru": "Формулы вместо ключей",
+     "en": "Parametric animation",
+     "ru": "Параметрическая анимация",
      "items": [
       {
        "ru": {
@@ -229,7 +229,7 @@
     {
      "id": "smooth",
      "en": "Smooth and improve an animation",
-     "ru": "Сглаживание и улучшение",
+     "ru": "Сглаживание и улучшение анимации",
      "items": [
       {
        "ru": {
@@ -241,18 +241,6 @@
         "name": "Smooth…",
         "text": "smooths the motion and removes extra keys",
         "where": "Graph"
-       }
-      },
-      {
-       "ru": {
-        "name": "Reduce keys…",
-        "text": "меньше ключей при той же форме кривой (шире, чем Clean Up)",
-        "where": "меню анимации"
-       },
-       "en": {
-        "name": "Reduce keys…",
-        "text": "fewer keys with the same curve shape (does more than Clean Up)",
-        "where": "animation menu"
        }
       },
       {
@@ -412,49 +400,13 @@
         "text": "every save updates the skeleton",
         "where": "Properties, Images"
        }
-      },
-      {
-       "ru": {
-        "name": "Trace сразу многих картинок",
-        "text": "контур и меш сразу для многих картинок (в Spine разом можно только сделать меши, без Trace)",
-        "where": "Mesh > Trace…, Trace meshes…"
-       },
-       "en": {
-        "name": "Trace many images at once",
-        "text": "outline and mesh for many pictures in one go (Spine makes meshes for many at once, without Trace)",
-        "where": "Mesh > Trace…, Trace meshes…"
-       }
-      },
-      {
-       "ru": {
-        "name": "Trace клиппинга",
-        "text": "делает контур маски по картинке",
-        "where": "Edit Clipping"
-       },
-       "en": {
-        "name": "Clipping Trace",
-        "text": "makes the mask outline from a picture",
-        "where": "Edit Clipping"
-       }
-      },
-      {
-       "ru": {
-        "name": "Holes",
-        "text": "маска вырезает и дырки картинки",
-        "where": "Edit Clipping > Trace"
-       },
-       "en": {
-        "name": "Holes",
-        "text": "the mask also cuts the holes of the picture",
-        "where": "Edit Clipping > Trace"
-       }
       }
      ]
     },
     {
      "id": "export",
      "en": "Show your animation anywhere",
-     "ru": "Показать анимацию где угодно",
+     "ru": "Покажите анимацию где угодно",
      "items": [
       {
        "ru": {
@@ -466,18 +418,6 @@
         "name": "Export > Web page",
         "text": "a single .html that plays the animations in any browser",
         "where": "Export"
-       }
-      },
-      {
-       "ru": {
-        "name": "MP4 и WebM",
-        "text": "видео, WebM с прозрачностью (в Spine AVI, MOV, GIF)",
-        "where": "Export > Media"
-       },
-       "en": {
-        "name": "MP4 and WebM",
-        "text": "video, WebM with transparency (Spine has AVI, MOV, GIF)",
-        "where": "Export > Media"
        }
       }
      ]
@@ -519,12 +459,12 @@
       {
        "en": {
         "name": "Soft selection with Alt",
-        "text": "right under Alt while dragging vertices",
+        "text": "Alt while dragging vertices",
         "where": "Viewport"
        },
        "ru": {
-        "name": "Мягкое выделение по Alt",
-        "text": "прямо на Alt при перетаскивании вершин",
+        "name": "Мягкое выделение с Alt",
+        "text": "Alt при перетаскивании вершин",
         "where": "Viewport"
        }
       },
@@ -538,6 +478,18 @@
         "name": "Цвет нескольких ключей",
         "text": "меняется сразу у всех выбранных",
         "where": "Adjust"
+       }
+      },
+      {
+       "en": {
+        "name": "Copy a bone branch",
+        "text": "a whole bone branch is copied together with its constraints",
+        "where": "Ctrl+D"
+       },
+       "ru": {
+        "name": "Копия ветви костей",
+        "text": "ветвь костей копируется целиком вместе с констрейнтами",
+        "where": "Ctrl+D"
        }
       },
       {
@@ -555,12 +507,12 @@
       {
        "ru": {
         "name": "Прозрачность",
-        "text": "меняется движением мыши по образцу цвета — ключ ставится сам",
+        "text": "меняется свайпом мыши по семплу цвета — ключ ставится сам",
         "where": "панель Transform"
        },
        "en": {
         "name": "Alpha",
-        "text": "changes by moving the mouse across the colour swatch — the key is set for you",
+        "text": "changes by swiping the mouse across the colour swatch — the key is set for you",
         "where": "Transform panel"
        }
       },
@@ -579,25 +531,37 @@
       {
        "ru": {
         "name": "Onion",
-        "text": "только на выбранном отрезке таймлайна",
+        "text": "статичный Onion skin для выбранного фрагмента анимации",
         "where": "строка Onion, Animate"
        },
        "en": {
         "name": "Onion",
-        "text": "only on a chosen stretch of the timeline",
+        "text": "static onion skin for a chosen stretch of the animation",
         "where": "Onion row, Animate"
        }
       },
       {
        "ru": {
         "name": "World",
-        "text": "показывает, где кость на самом деле",
+        "text": "показывает, где мировые координаты кости",
         "where": "кнопка в Graph"
        },
        "en": {
         "name": "World",
-        "text": "shows where a bone really is",
+        "text": "shows the world position of a bone",
         "where": "button in Graph"
+       }
+      },
+      {
+       "ru": {
+        "name": "Автоклиппинг с отверстиями",
+        "text": "маска клиппинга делается по картинке сама, вместе с отверстиями",
+        "where": "Edit Clipping > Trace"
+       },
+       "en": {
+        "name": "Auto clipping with holes",
+        "text": "the clipping mask is made from a picture by itself, holes included",
+        "where": "Edit Clipping > Trace"
        }
       },
       {
