@@ -12,12 +12,12 @@ const SMALL = ['smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColou
 // ═══════ Texts ═══════
 const TEXT = {
   en: {
-    tagline: 'Free editor for Spine 4.1 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
+    tagline: 'Free editor for Spine 4.1 and 3.8 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
     filesTitle: 'Works with your files',
-    filesText: 'Open your Spine 4.1 JSON, edit, export — your game’s Spine runtime plays it as before. Spine 3.8 JSON opens too.',
+    filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before.',
     step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
-    step3: 'Export', step3Text: 'Spine 4.1 JSON for your game',
+    step3: 'Export', step3Text: 'Spine JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
     plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own settings panel. For example, a particle plugin.'],
     functions: ['Parametric animation', 'Copy the skeleton data into a chatbot and paste back its formulas for a simple motion, or write the formulas yourself: sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it into optimized keys.'],
@@ -41,12 +41,12 @@ const TEXT = {
     smallClip: 'Auto clipping with holes.'
   },
   ru: {
-    tagline: 'Бесплатный редактор для Spine 4.1 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
+    tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
     filesTitle: 'Работает с вашими файлами',
-    filesText: 'Откройте свой Spine 4.1 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде. Spine 3.8 JSON тоже открывается.',
+    filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде.',
     step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
-    step3: 'Экспортировать', step3Text: 'Spine 4.1 JSON для вашей игры',
+    step3: 'Экспортировать', step3Text: 'Spine JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
     plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью настроек. Например, плагин частиц.'],
     functions: ['Параметрическая анимация', 'Скопируйте данные скелета в чат-бот и вставьте его формулы для простого движения, либо напишите формулы сами: качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в оптимизированные ключи.'],
