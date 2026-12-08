@@ -234,12 +234,12 @@
       {
        "ru": {
         "name": "Smooth…",
-        "text": "сглаживает движение и убирает лишние ключи",
+        "text": "сглаживает движение и оптимизирует ключи",
         "where": "Graph"
        },
        "en": {
         "name": "Smooth…",
-        "text": "smooths the motion and removes extra keys",
+        "text": "smooths the motion and optimizes the keys",
         "where": "Graph"
        }
       },
@@ -433,14 +433,14 @@
      "id": "conveniences",
      "items": [
       {
-       "en": {
-        "name": "Key by double click",
-        "text": "double click a timeline row puts a key, double click a key removes it",
+       "ru": {
+        "name": "Полосы на таймлайне",
+        "text": "на таймлайне видны изменения ключей трансформации, переключения аттачментов и цвета",
         "where": "Keys"
        },
-       "ru": {
-        "name": "Ключ двойным кликом",
-        "text": "двойной клик по строке ставит ключ, по ключу — убирает",
+       "en": {
+        "name": "Timeline bars",
+        "text": "the timeline shows how transform keys change, attachment switches and colour",
         "where": "Keys"
        }
       },
@@ -478,6 +478,18 @@
         "name": "Цвет нескольких ключей",
         "text": "меняется сразу у всех выбранных",
         "where": "Adjust"
+       }
+      },
+      {
+       "en": {
+        "name": "Key by double click",
+        "text": "double click a timeline row puts a key, double click a key removes it",
+        "where": "Keys"
+       },
+       "ru": {
+        "name": "Ключ двойным кликом",
+        "text": "двойной клик по строке ставит ключ, по ключу — убирает",
+        "where": "Keys"
        }
       },
       {
@@ -562,18 +574,6 @@
         "name": "Auto clipping with holes",
         "text": "the clipping mask is made from a picture by itself, holes included",
         "where": "Edit Clipping > Trace"
-       }
-      },
-      {
-       "ru": {
-        "name": "Полосы по значению",
-        "text": "видно, где значение меняется сильнее",
-        "where": "Keys"
-       },
-       "en": {
-        "name": "Value bars",
-        "text": "shows where a value changes more",
-        "where": "Keys"
        }
       },
       {
