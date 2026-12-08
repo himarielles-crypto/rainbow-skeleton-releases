@@ -2,6 +2,17 @@
   {
     "date": "2026-12-08",
     "en": [
+      "Fix: a new parent no longer shrinks or mirrors sheared bones",
+      "Duplicate: the copied slots go in one block above the originals, clipping works"
+    ],
+    "ru": [
+      "Исправлено: смена родителя больше не сжимает и не отражает кости со сдвигом",
+      "Duplicate: копии слотов идут одним блоком над оригиналами, маски работают"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "en": [
       "Keys: a dashed band before the first key shows that it changes the setup pose"
     ],
     "ru": [
@@ -15,21 +26,6 @@
     ],
     "ru": [
       "Без входа: программа свободна для всех"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "en": [
-      "Onion: silhouettes of the whole character over a range on the timeline; it can follow the playhead",
-      "Graph > World: faded curves show where the bone really is",
-      "A JSON beside an outdated atlas takes its pictures from images/, as in Spine",
-      "Fixes of + Clipping, + Path and Skin required"
-    ],
-    "ru": [
-      "Onion: силуэты всего персонажа в отрезке на таймлайне, отрезок может идти за ползунком",
-      "Graph > World: бледные кривые показывают, где кость на самом деле",
-      "JSON рядом с устаревшим атласом берёт картинки из images/, как в Spine",
-      "Исправления + Clipping, + Path и Skin required"
     ]
   }
 ]
