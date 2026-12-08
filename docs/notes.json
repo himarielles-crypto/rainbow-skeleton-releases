@@ -2,6 +2,15 @@
   {
     "date": "2026-12-08",
     "en": [
+      "Keys: a dashed band before the first key shows that it changes the setup pose"
+    ],
+    "ru": [
+      "Keys: пунктир до первого ключа показывает, что ключ меняет позу Setup"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "en": [
       "No sign-in: the program is free for everyone"
     ],
     "ru": [
@@ -21,21 +30,6 @@
       "Graph > World: бледные кривые показывают, где кость на самом деле",
       "JSON рядом с устаревшим атласом берёт картинки из images/, как в Spine",
       "Исправления + Clipping, + Path и Skin required"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "en": [
-      "Sequence keys shown on the timeline: move, copy, delete",
-      "Files are saved safely; Open asks before replacing unsaved work",
-      "Broken files open with a plain red reason; Spine 4.2 JSON opens with a warning",
-      "Many fixes of Undo, skins, copy / paste, import and big skeletons"
-    ],
-    "ru": [
-      "Ключи Sequence видны на таймлайне: двигать, копировать, удалять",
-      "Файлы сохраняются надёжно; Open спрашивает, прежде чем заменить несохранённое",
-      "Сломанные файлы открываются с понятной красной причиной; JSON Spine 4.2 — с предупреждением",
-      "Много исправлений Undo, скинов, копирования, импорта и больших скелетов"
     ]
   }
 ]
