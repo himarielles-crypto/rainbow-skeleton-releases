@@ -7,7 +7,7 @@ const VIDEO = { file: '', youtube: '' };
 // The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
 const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
 // "Handy in everyday work" under the cards: the keys of its lines in TEXT
-const SMALL = ['smallKey', 'smallMorph', 'smallSoft', 'smallAlpha', 'smallColour', 'smallCurves', 'smallOnion', 'smallWorld'];
+const SMALL = ['smallKey', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallCurves', 'smallWorld', 'smallOnion', 'smallBranch', 'smallClip'];
 
 // ═══════ Texts ═══════
 const TEXT = {
@@ -19,23 +19,25 @@ const TEXT = {
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
     step3: 'Export', step3Text: 'Spine 4.1 JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
-    plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own panel. It runs in a sandbox and undoes in one step. Particles are built in.'],
-    functions: ['Formulas instead of keys', 'Sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it to keys.'],
-    aianim: ['Animation from words or video', 'A new animation without keying by hand. Describe it to a chatbot and its answer becomes keys, or take the motion from a video of a person.'],
-    transfer: ['Move motion around', 'Put the motion of one bone chain onto another. Import a skeleton with its animations, or only the animations you pick. Copy a whole bone branch.'],
-    smooth: ['Smooth and lighten an animation', 'Smooth evens out the motion, Reduce keys removes extra keys and keeps the shape of the curves, so the animation gets lighter for the game. Tune makes a swing wider and a hit snappier.'],
-    rig: ['Rig fast with the mouse', 'Set the rotation and length of a bone in one drag, bend a knee while its ends stay, close a gap in a knee with one button.'],
-    images: ['Pictures right in the editor', 'Paint and fix pictures without leaving the editor, or in your own program with the skeleton updating by itself. Outlines and meshes for many pictures at once, clipping masks from a picture.'],
-    export: ['Show your animation anywhere', 'One .html file that plays in any browser: send it to a client or the team. MP4 and transparent WebM too.'],
+    plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own panel. For example, a particle plugin.'],
+    functions: ['Parametric animation', 'Copy the skeleton data into a chatbot and paste back its formulas for a simple motion, or write the formulas yourself: sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it into optimized keys.'],
+    aianim: ['Animation from words or video', 'Describe an animation to a chatbot and its answer becomes keys, or use motion capture for a rough draft.'],
+    transfer: ['Move motion around', 'Animation presets: put the motion of one bone chain onto another.'],
+    smooth: ['Smooth and improve an animation', 'Smooth evens out the motion, Tune makes a swing wider and a hit snappier.'],
+    rig: ['Rig fast with the mouse', 'Set the rotation and length of a bone in one drag, bend a knee while its ends stay.'],
+    images: ['Pictures right in the editor', 'Paint and fix pictures without leaving the editor.'],
+    export: ['Show your animation anywhere', 'One .html file with all animations that plays on any device: send it to a client or the team.'],
     smallTitle: 'Handy in everyday work',
     smallKey: 'Put and remove keys with a double click.',
     smallMorph: 'The timeline and the graph switch with a smooth transition.',
-    smallSoft: 'Soft selection of vertices right under Alt.',
-    smallAlpha: 'Change the alpha by moving the mouse across the colour swatch — the key is set for you.',
+    smallAlpha: 'Change the alpha by swiping the mouse across the colour swatch — the key is set for you.',
+    smallSoft: 'Soft selection with Alt.',
     smallColour: 'Change the colour of several keys at once.',
     smallCurves: 'Ready-made and your own curves right in the right-click menu of a key.',
-    smallOnion: 'Onion skin only on a chosen stretch of the timeline.',
-    smallWorld: 'Graph shows where a bone really is.'
+    smallWorld: 'Graph shows the world position of a bone.',
+    smallOnion: 'Static onion skin for a chosen stretch of the animation.',
+    smallBranch: 'Copy a whole bone branch together with its constraints.',
+    smallClip: 'Auto clipping with holes.'
   },
   ru: {
     tagline: 'Бесплатный редактор для Spine 4.1 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
@@ -45,23 +47,25 @@ const TEXT = {
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
     step3: 'Экспортировать', step3Text: 'Spine 4.1 JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
-    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью. Он работает в песочнице и отменяется одним шагом. Частицы встроены.'],
-    functions: ['Формулы вместо ключей', 'Качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в ключи.'],
-    aianim: ['Анимация по описанию или из видео', 'Новая анимация без расстановки ключей вручную. Опишите её чат-боту, и ответ станет ключами, или возьмите движение из видео с человеком.'],
-    transfer: ['Перенос движения', 'Движение одной цепочки костей переносится на другую. Скелет импортируется вместе с анимациями или только выбранные анимации. Ветвь костей копируется целиком.'],
-    smooth: ['Сглаживание и облегчение анимации', 'Smooth сглаживает движение, Reduce keys убирает лишние ключи и сохраняет форму кривых — анимация становится легче для игры. Tune делает замах шире, а удар резче.'],
-    rig: ['Быстрый риг мышью', 'Поворот и длина кости задаются одним движением, колено сгибается, а концы остаются на месте, зазор в колене убирается одной кнопкой.'],
-    images: ['Картинки прямо в редакторе', 'Картинки рисуются и правятся, не выходя из редактора, или в своей программе — скелет обновляется сам. Контуры и меши сразу для многих картинок, маски клиппинга по картинке.'],
-    export: ['Покажите анимацию где угодно', 'Один файл .html, который играет в любом браузере: отправьте заказчику или команде. А ещё MP4 и прозрачный WebM.'],
+    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью. Например, плагин частиц.'],
+    functions: ['Параметрическая анимация', 'Скопируйте данные скелета в чат-бот и вставьте его формулы для простого движения, либо напишите формулы сами: качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в оптимизированные ключи.'],
+    aianim: ['Анимация по описанию или из видео', 'Опишите анимацию чат-боту, и ответ станет ключами, или сделайте motion capture для наброска анимации.'],
+    transfer: ['Перенос движения', 'Анимационные пресеты: движение одной цепочки костей переносится на другую.'],
+    smooth: ['Сглаживание и улучшение анимации', 'Smooth сглаживает движение, Tune делает замах шире, а удар резче.'],
+    rig: ['Быстрый риг мышью', 'Поворот и длина кости задаются одним движением, колено сгибается, а концы остаются на месте.'],
+    images: ['Картинки прямо в редакторе', 'Картинки рисуются и правятся, не выходя из редактора.'],
+    export: ['Покажите анимацию где угодно', 'Один файл .html на все анимации, который играет на любом устройстве: отправьте заказчику или команде.'],
     smallTitle: 'Удобно в работе',
     smallKey: 'Ключи ставятся и убираются двойным кликом.',
     smallMorph: 'Таймлайн и график переключаются плавным переходом.',
-    smallSoft: 'Мягкое выделение вершин — прямо на Alt.',
-    smallAlpha: 'Прозрачность меняется движением мыши по образцу цвета — ключ ставится сам.',
+    smallAlpha: 'Прозрачность меняется свайпом мыши по семплу цвета — ключ ставится сам.',
+    smallSoft: 'Мягкое выделение с Alt.',
     smallColour: 'Цвет нескольких ключей меняется сразу.',
     smallCurves: 'Готовые и свои кривые прямо в меню по правому клику на ключе.',
-    smallOnion: 'Onion только на выбранном отрезке таймлайна.',
-    smallWorld: 'Graph показывает, где кость на самом деле.'
+    smallWorld: 'Graph показывает, где мировые координаты кости.',
+    smallOnion: 'Статичный Onion skin для выбранного фрагмента анимации.',
+    smallBranch: 'Ветвь костей копируется целиком вместе с констрейнтами.',
+    smallClip: 'Автоклиппинг с отверстиями.'
   }
 };
 
