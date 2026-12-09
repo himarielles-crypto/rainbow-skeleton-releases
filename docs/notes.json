@@ -2,6 +2,19 @@
   {
     "date": "2026-12-09",
     "en": [
+      "Bone Trail in Animate: shows the path of the bone tip",
+      "Mesh: asks what to do when its picture changed size (new Image, project open, external editor)",
+      "Bone Properties: the Shape row fits in one line"
+    ],
+    "ru": [
+      "Trail кости в Animate: показывает путь конца кости",
+      "Меш: спрашивает, что делать, если картинка сменила размер (новая Image, открытие проекта, внешний редактор)",
+      "Properties кости: строка Shape умещается в одну линию"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "en": [
       "Fix: export no longer shows bits of other pictures around meshes",
       "Bone Properties: Shape, Make sub-root and Skin required in one row"
     ],
@@ -21,19 +34,6 @@
       "Images: возврат к прежней / исходной картинке после правки (Properties, правый клик в Images)",
       "Корневая кость: Make sub-root переносит всё на новую кость под чистым корнем",
       "Дерево: Shift+клик выделяет диапазон того же типа, что первая выбранная строка"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "en": [
-      "Import skeleton: its root becomes a bone named after it, no second root",
-      "Import skeleton: a short suffix only on clashing names, or on all names",
-      "Import skeleton: a ? button opens its help"
-    ],
-    "ru": [
-      "Import skeleton: корень становится костью с именем скелета, второго корня нет",
-      "Import skeleton: короткий суффикс только у совпавших имён или у всех",
-      "Import skeleton: кнопка ? открывает справку окна"
     ]
   }
 ]
