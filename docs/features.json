@@ -319,8 +319,8 @@
     },
     {
      "id": "rig",
-     "en": "Rig fast with the mouse",
-     "ru": "Быстрый риг мышью",
+     "en": "Quick rig adjustment",
+     "ru": "Быстрая адаптация рига",
      "items": [
       {
        "ru": {
@@ -433,6 +433,42 @@
      "id": "conveniences",
      "items": [
       {
+       "en": {
+        "name": "Copy a bone branch",
+        "text": "a whole bone branch is copied together with its constraints",
+        "where": "Ctrl+D"
+       },
+       "ru": {
+        "name": "Копия ветви костей",
+        "text": "ветвь костей копируется целиком вместе с констрейнтами",
+        "where": "Ctrl+D"
+       }
+      },
+      {
+       "ru": {
+        "name": "Автоклиппинг с отверстиями",
+        "text": "маска клиппинга делается по картинке сама, вместе с отверстиями",
+        "where": "Edit Clipping > Trace"
+       },
+       "en": {
+        "name": "Auto clipping with holes",
+        "text": "the clipping mask is made from a picture by itself, holes included",
+        "where": "Edit Clipping > Trace"
+       }
+      },
+      {
+       "en": {
+        "name": "Import skeletons with animations",
+        "text": "another skeleton comes in together with its animations",
+        "where": "Import skeleton…"
+       },
+       "ru": {
+        "name": "Импорт скелетов с анимациями",
+        "text": "другой скелет добавляется вместе с анимациями",
+        "where": "Import skeleton…"
+       }
+      },
+      {
        "ru": {
         "name": "Полосы на таймлайне",
         "text": "на таймлайне видны изменения ключей трансформации, переключения аттачментов и цвета",
@@ -454,6 +490,18 @@
         "name": "Плавный переход Keys / Graph",
         "text": "таймлайн и график переключаются с переходом",
         "where": "таймлайн"
+       }
+      },
+      {
+       "ru": {
+        "name": "Прозрачность",
+        "text": "меняется свайпом мыши по семплу цвета — ключ ставится сам",
+        "where": "панель Transform"
+       },
+       "en": {
+        "name": "Alpha",
+        "text": "changes by swiping the mouse across the colour swatch — the key is set for you",
+        "where": "Transform panel"
        }
       },
       {
@@ -493,42 +541,6 @@
        }
       },
       {
-       "en": {
-        "name": "Copy a bone branch",
-        "text": "a whole bone branch is copied together with its constraints",
-        "where": "Ctrl+D"
-       },
-       "ru": {
-        "name": "Копия ветви костей",
-        "text": "ветвь костей копируется целиком вместе с констрейнтами",
-        "where": "Ctrl+D"
-       }
-      },
-      {
-       "ru": {
-        "name": "Soft selection жестом",
-        "text": "размер и мягкость мышью (само мягкое выделение в Spine есть)",
-        "where": "Alt+правая кнопка"
-       },
-       "en": {
-        "name": "Soft selection by gesture",
-        "text": "size and softness with the mouse (Spine has soft selection itself)",
-        "where": "Alt+right button"
-       }
-      },
-      {
-       "ru": {
-        "name": "Прозрачность",
-        "text": "меняется свайпом мыши по семплу цвета — ключ ставится сам",
-        "where": "панель Transform"
-       },
-       "en": {
-        "name": "Alpha",
-        "text": "changes by swiping the mouse across the colour swatch — the key is set for you",
-        "where": "Transform panel"
-       }
-      },
-      {
        "ru": {
         "name": "Кривые",
         "text": "готовые и свои кривые прямо в меню по правому клику на ключе",
@@ -538,6 +550,18 @@
         "name": "Curves",
         "text": "ready-made and your own curves right in the right-click menu of a key",
         "where": "right click a key"
+       }
+      },
+      {
+       "ru": {
+        "name": "World",
+        "text": "показывает мировые координаты кости",
+        "where": "кнопка в Graph"
+       },
+       "en": {
+        "name": "World",
+        "text": "shows the world coordinates of a bone",
+        "where": "button in Graph"
        }
       },
       {
@@ -554,30 +578,6 @@
       },
       {
        "ru": {
-        "name": "World",
-        "text": "показывает, где мировые координаты кости",
-        "where": "кнопка в Graph"
-       },
-       "en": {
-        "name": "World",
-        "text": "shows the world position of a bone",
-        "where": "button in Graph"
-       }
-      },
-      {
-       "ru": {
-        "name": "Автоклиппинг с отверстиями",
-        "text": "маска клиппинга делается по картинке сама, вместе с отверстиями",
-        "where": "Edit Clipping > Trace"
-       },
-       "en": {
-        "name": "Auto clipping with holes",
-        "text": "the clipping mask is made from a picture by itself, holes included",
-        "where": "Edit Clipping > Trace"
-       }
-      },
-      {
-       "ru": {
         "name": "Распутывание меша",
         "text": "распутывает меш",
         "where": "Properties меша, Animate"
@@ -586,6 +586,30 @@
         "name": "Untangle a mesh",
         "text": "untangles a mesh",
         "where": "mesh Properties, Animate"
+       }
+      },
+      {
+       "ru": {
+        "name": "Линейки и направляющие",
+        "text": "вытягиваются из линеек, сохраняются в файле",
+        "where": "линейки"
+       },
+       "en": {
+        "name": "Rulers and guides",
+        "text": "guides are pulled from the rulers and saved in the file",
+        "where": "rulers"
+       }
+      },
+      {
+       "ru": {
+        "name": "Soft selection жестом",
+        "text": "размер и мягкость мышью (само мягкое выделение в Spine есть)",
+        "where": "Alt+правая кнопка"
+       },
+       "en": {
+        "name": "Soft selection by gesture",
+        "text": "size and softness with the mouse (Spine has soft selection itself)",
+        "where": "Alt+right button"
        }
       },
       {
@@ -634,18 +658,6 @@
         "name": "Middle click",
         "text": "hides and shows the side panels",
         "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Направляющие",
-        "text": "вытягиваются из линеек, сохраняются в файле",
-        "where": "линейки"
-       },
-       "en": {
-        "name": "Guides",
-        "text": "dragged out of the rulers, saved in the file",
-        "where": "rulers"
        }
       },
       {
