@@ -2,6 +2,17 @@
   {
     "date": "2026-12-09",
     "en": [
+      "Fix: export no longer shows bits of other pictures around meshes",
+      "Bone Properties: Shape, Make sub-root and Skin required in one row"
+    ],
+    "ru": [
+      "Исправлено: экспорт больше не показывает кусочки других картинок у мешей",
+      "Properties кости: Shape, Make sub-root и Skin required в одной строке"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "en": [
       "Images: Revert to previous / Revert to original after an edit (Properties, right-click in Images)",
       "Root bone: Make sub-root moves everything onto a new bone under a clean root",
       "Tree: Shift+click selects a range of the first selected row's kind"
@@ -23,17 +34,6 @@
       "Import skeleton: корень становится костью с именем скелета, второго корня нет",
       "Import skeleton: короткий суффикс только у совпавших имён или у всех",
       "Import skeleton: кнопка ? открывает справку окна"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "en": [
-      "Fix: a new parent no longer shrinks or mirrors sheared bones",
-      "Duplicate: the copied slots go in one block above the originals, clipping works"
-    ],
-    "ru": [
-      "Исправлено: смена родителя больше не сжимает и не отражает кости со сдвигом",
-      "Duplicate: копии слотов идут одним блоком над оригиналами, маски работают"
     ]
   }
 ]
