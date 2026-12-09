@@ -7,12 +7,12 @@ const VIDEO = { file: '', youtube: '' };
 // The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
 const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
 // "Handy in everyday work" under the cards: the keys of its lines in TEXT
-const SMALL = ['smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallKey', 'smallCurves', 'smallWorld', 'smallOnion', 'smallBranch', 'smallClip', 'smallUntangle'];
+const SMALL = ['smallBranch', 'smallClip', 'smallImport', 'smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallKey', 'smallCurves', 'smallWorld', 'smallOnion', 'smallUntangle', 'smallGuides'];
 
 // ═══════ Texts ═══════
 const TEXT = {
   en: {
-    tagline: 'Free animation editor for Spine runtimes', download: 'Download for Windows', videoSoon: 'Video soon',
+    tagline: 'Free editor for Spine 4.1 and 3.8 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
     filesTitle: 'Works with your files',
     filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before. With your Spine installed, .spine projects open and save through it (Spine CLI).',
     step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
@@ -20,11 +20,11 @@ const TEXT = {
     step3: 'Export', step3Text: 'Spine JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
     plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own settings panel. For example, a particle plugin.'],
-    functions: ['Parametric animation', 'Copy the skeleton data into a chatbot and paste back its formulas for a simple motion, or write the formulas yourself: sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it into optimized keys.'],
+    functions: ['Parametric animation', 'Copy the skeleton data into a chatbot and paste back its system of formulas for a simple motion, or write the formulas yourself: sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it into optimized keys.'],
     aianim: ['Animation from words or video', 'Describe an animation to a chatbot and its answer becomes keys, or use motion capture for a rough draft.'],
     transfer: ['Move motion around', 'Animation presets: save the motion of one bone chain and put it onto another.'],
     smooth: ['Smooth and improve an animation', 'Smooth evens out the motion and optimizes the keys, Tune makes a swing wider and a hit snappier.'],
-    rig: ['Rig fast with the mouse', 'Set the rotation and length of a bone in one drag, bend a knee while its ends stay.'],
+    rig: ['Quick rig adjustment', 'Set the rotation, the length of a bone and the position of a knee in one drag.'],
     images: ['Pictures right in the editor', 'Paint and fix pictures without leaving the editor.'],
     export: ['Show your animation anywhere', 'One .html file with all animations that plays on any device: send it to a client or the team.'],
     smallTitle: 'Handy in everyday work',
@@ -35,14 +35,16 @@ const TEXT = {
     smallSoft: 'Soft selection with Alt.',
     smallColour: 'Change the colour of several keys at once.',
     smallCurves: 'Ready-made and your own curves right in the right-click menu of a key.',
-    smallWorld: 'Graph shows the world position of a bone.',
+    smallWorld: 'Graph shows the world coordinates of a bone.',
     smallOnion: 'Static onion skin for a chosen stretch of the animation.',
     smallBranch: 'Copy a whole bone branch together with its constraints.',
     smallClip: 'Auto clipping with holes.',
-    smallUntangle: 'Untangle a mesh.'
+    smallUntangle: 'Untangle a mesh.',
+    smallImport: 'Import skeletons together with their animations.',
+    smallGuides: 'Rulers and guides.'
   },
   ru: {
-    tagline: 'Бесплатный редактор анимации для Spine-рантаймов', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
+    tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
     filesTitle: 'Работает с вашими файлами',
     filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде. Если у вас установлен Spine, проекты .spine открываются и сохраняются через него (Spine CLI).',
     step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
@@ -50,11 +52,11 @@ const TEXT = {
     step3: 'Экспортировать', step3Text: 'Spine JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
     plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью настроек. Например, плагин частиц.'],
-    functions: ['Параметрическая анимация', 'Скопируйте данные скелета в чат-бот и вставьте его формулы для простого движения, либо напишите формулы сами: качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в оптимизированные ключи.'],
+    functions: ['Параметрическая анимация', 'Скопируйте данные скелета в чат-бот и вставьте от него систему формул для простого движения, либо напишите формулы сами: качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в оптимизированные ключи.'],
     aianim: ['Анимация по описанию или из видео', 'Опишите анимацию чат-боту, и ответ станет ключами, или сделайте motion capture для наброска анимации.'],
     transfer: ['Перенос движения', 'Анимационные пресеты: движение одной цепочки костей можно сохранить и перенести на другую.'],
     smooth: ['Сглаживание и улучшение анимации', 'Smooth сглаживает движение и оптимизирует ключи, Tune делает замах шире, а удар резче.'],
-    rig: ['Быстрый риг мышью', 'Поворот и длина кости задаются одним движением, колено сгибается, а концы остаются на месте.'],
+    rig: ['Быстрая адаптация рига', 'Поворот, длина кости и положение колена задаются одним движением.'],
     images: ['Картинки прямо в редакторе', 'Картинки рисуются и правятся, не выходя из редактора.'],
     export: ['Покажите анимацию где угодно', 'Один файл .html на все анимации, который играет на любом устройстве: отправьте заказчику или команде.'],
     smallTitle: 'Удобно в работе',
@@ -65,11 +67,13 @@ const TEXT = {
     smallSoft: 'Мягкое выделение с Alt.',
     smallColour: 'Цвет нескольких ключей меняется сразу.',
     smallCurves: 'Готовые и свои кривые прямо в меню по правому клику на ключе.',
-    smallWorld: 'Graph показывает, где мировые координаты кости.',
+    smallWorld: 'Graph показывает мировые координаты кости.',
     smallOnion: 'Статичный Onion skin для выбранного фрагмента анимации.',
     smallBranch: 'Ветвь костей копируется целиком вместе с констрейнтами.',
     smallClip: 'Автоклиппинг с отверстиями.',
-    smallUntangle: 'Распутывание меша.'
+    smallUntangle: 'Распутывание меша.',
+    smallImport: 'Импорт скелетов вместе с анимациями.',
+    smallGuides: 'Линейки и направляющие.'
   }
 };
 
