@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-09",
+    "en": [
+      "Images: Revert to previous / Revert to original after an edit (Properties, right-click in Images)",
+      "Root bone: Make sub-root moves everything onto a new bone under a clean root",
+      "Tree: Shift+click selects a range of the first selected row's kind"
+    ],
+    "ru": [
+      "Images: возврат к прежней / исходной картинке после правки (Properties, правый клик в Images)",
+      "Корневая кость: Make sub-root переносит всё на новую кость под чистым корнем",
+      "Дерево: Shift+клик выделяет диапазон того же типа, что первая выбранная строка"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "en": [
       "Import skeleton: its root becomes a bone named after it, no second root",
@@ -21,15 +34,6 @@
     "ru": [
       "Исправлено: смена родителя больше не сжимает и не отражает кости со сдвигом",
       "Duplicate: копии слотов идут одним блоком над оригиналами, маски работают"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "en": [
-      "Keys: a dashed band before the first key shows that it changes the setup pose"
-    ],
-    "ru": [
-      "Keys: пунктир до первого ключа показывает, что ключ меняет позу Setup"
     ]
   }
 ]
