@@ -2,6 +2,21 @@
   {
     "date": "2026-12-10",
     "en": [
+      "Several editor windows at once",
+      "Ctrl+Shift copies of keys keep their curves",
+      "First = last button in the Graph too",
+      "Hidden bones kept in .spine files"
+    ],
+    "ru": [
+      "Несколько окон редактора сразу",
+      "Копии ключей по Ctrl+Shift сохраняют кривые",
+      "Кнопка First = last и в Graph",
+      "Скрытые кости сохраняются в .spine"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "en": [
       "Compensate Bones: the bones of transform constraints stay in place too",
       "G into weights opens the Weights panel"
     ],
@@ -19,19 +34,6 @@
     "ru": [
       "Trail: точка на каждом кадре показывает скорость; рисуется поверх костей",
       "Исправлено: в Graph нет усов там, где нет ключа"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "en": [
-      "Bone Trail in Animate: shows the path of the bone tip",
-      "Mesh: asks what to do when its picture changed size (new Image, project open, external editor)",
-      "Bone Properties: the Shape row fits in one line"
-    ],
-    "ru": [
-      "Trail кости в Animate: показывает путь конца кости",
-      "Меш: спрашивает, что делать, если картинка сменила размер (новая Image, открытие проекта, внешний редактор)",
-      "Properties кости: строка Shape умещается в одну линию"
     ]
   }
 ]
