@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "en": [
+      "Trail: a dot at every frame shows the speed; drawn over the bones",
+      "Fix: Graph no longer shows handles where there is no key"
+    ],
+    "ru": [
+      "Trail: точка на каждом кадре показывает скорость; рисуется поверх костей",
+      "Исправлено: в Graph нет усов там, где нет ключа"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "en": [
       "Bone Trail in Animate: shows the path of the bone tip",
@@ -21,19 +32,6 @@
     "ru": [
       "Исправлено: экспорт больше не показывает кусочки других картинок у мешей",
       "Properties кости: Shape, Make sub-root и Skin required в одной строке"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "en": [
-      "Images: Revert to previous / Revert to original after an edit (Properties, right-click in Images)",
-      "Root bone: Make sub-root moves everything onto a new bone under a clean root",
-      "Tree: Shift+click selects a range of the first selected row's kind"
-    ],
-    "ru": [
-      "Images: возврат к прежней / исходной картинке после правки (Properties, правый клик в Images)",
-      "Корневая кость: Make sub-root переносит всё на новую кость под чистым корнем",
-      "Дерево: Shift+клик выделяет диапазон того же типа, что первая выбранная строка"
     ]
   }
 ]
