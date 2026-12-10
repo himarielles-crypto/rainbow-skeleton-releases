@@ -2,6 +2,17 @@
   {
     "date": "2026-12-10",
     "en": [
+      "Compensate Bones: the bones of transform constraints stay in place too",
+      "G into weights opens the Weights panel"
+    ],
+    "ru": [
+      "Компенсация Bones: кости Transform-констрейнтов тоже остаются на месте",
+      "G в правку весов открывает панель Weights"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "en": [
       "Trail: a dot at every frame shows the speed; drawn over the bones",
       "Fix: Graph no longer shows handles where there is no key"
     ],
@@ -21,17 +32,6 @@
       "Trail кости в Animate: показывает путь конца кости",
       "Меш: спрашивает, что делать, если картинка сменила размер (новая Image, открытие проекта, внешний редактор)",
       "Properties кости: строка Shape умещается в одну линию"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "en": [
-      "Fix: export no longer shows bits of other pictures around meshes",
-      "Bone Properties: Shape, Make sub-root and Skin required in one row"
-    ],
-    "ru": [
-      "Исправлено: экспорт больше не показывает кусочки других картинок у мешей",
-      "Properties кости: Shape, Make sub-root и Skin required в одной строке"
     ]
   }
 ]
