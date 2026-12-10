@@ -733,6 +733,18 @@
         "text": "editing a bone shifts all keys of the channel without selecting them",
         "where": "toolbar, Animate"
        }
+      },
+      {
+       "ru": {
+        "name": "Trail кости",
+        "text": "путь конца кости за всю анимацию, точка в текущем кадре; сразу для нескольких костей (в гайде Spine такого нет, только Ghosting)",
+        "where": "Properties кости, Animate"
+       },
+       "en": {
+        "name": "Bone Trail",
+        "text": "path of the bone tip over the whole animation, a dot at the current frame; several bones at once (the Spine guide has nothing like it, only Ghosting)",
+        "where": "bone Properties, Animate"
+       }
       }
      ]
     },
