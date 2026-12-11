@@ -411,12 +411,12 @@
       {
        "ru": {
         "name": "Export > Web page",
-        "text": "один .html, играет анимации в любом браузере",
+        "text": "один .html, играет анимации в любом браузере; заметки на кадре (рисунок и текст) сохраняются в самой странице",
         "where": "Export"
        },
        "en": {
         "name": "Export > Web page",
-        "text": "a single .html that plays the animations in any browser",
+        "text": "a single .html that plays the animations in any browser; notes on a frame (drawing and text) are kept in the page itself",
         "where": "Export"
        }
       }
