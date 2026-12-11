@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-11",
+    "en": [
+      "Web page export: draw and write notes on a frame, saved inside the page"
+    ],
+    "ru": [
+      "Экспорт Web page: рисунки и надписи на кадре, сохраняются в самой странице"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "en": [
       "Several editor windows at once",
@@ -23,17 +32,6 @@
     "ru": [
       "Компенсация Bones: кости Transform-констрейнтов тоже остаются на месте",
       "G в правку весов открывает панель Weights"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "en": [
-      "Trail: a dot at every frame shows the speed; drawn over the bones",
-      "Fix: Graph no longer shows handles where there is no key"
-    ],
-    "ru": [
-      "Trail: точка на каждом кадре показывает скорость; рисуется поверх костей",
-      "Исправлено: в Graph нет усов там, где нет ключа"
     ]
   }
 ]
