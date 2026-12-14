@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-15",
+    "en": [
+      "Keys stay smooth when moved in time",
+      "Graph: a square key has broken handles; Alt breaks them at the loop seam too",
+      "Tint black is keyed together with the colour, the strip in Keys shows it",
+      "Export: .atlas.txt for Unity"
+    ],
+    "ru": [
+      "Ключи остаются плавными при сдвиге по времени",
+      "Graph: квадратный ключ — усики сломаны; Alt ломает их и на стыке цикла",
+      "Tint black ключится вместе с цветом, полоска в Keys его показывает",
+      "Экспорт: .atlas.txt для Unity"
+    ]
+  },
+  {
     "date": "2026-12-14",
     "en": [
       "Functions: Drag preset for cloth and hair; bones with the same formula are edited together",
@@ -21,21 +36,6 @@
     ],
     "ru": [
       "Экспорт Web page: рисунки и надписи на кадре, сохраняются в самой странице"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "en": [
-      "Several editor windows at once",
-      "Ctrl+Shift copies of keys keep their curves",
-      "First = last button in the Graph too",
-      "Hidden bones kept in .spine files"
-    ],
-    "ru": [
-      "Несколько окон редактора сразу",
-      "Копии ключей по Ctrl+Shift сохраняют кривые",
-      "Кнопка First = last и в Graph",
-      "Скрытые кости сохраняются в .spine"
     ]
   }
 ]
