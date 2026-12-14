@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-14",
+    "en": [
+      "Functions: Drag preset for cloth and hair; bones with the same formula are edited together",
+      "Tune animation: wider swing up and down, the whole body moves with it",
+      "First = last: the other end of the loop follows while you drag",
+      "Animation presets work on a chain of bones"
+    ],
+    "ru": [
+      "Functions: пресет Drag для ткани и волос; кости с одинаковой формулой правятся вместе",
+      "Tune animation: размах шире вверх и вниз, двигается всё тело",
+      "First = last: другой конец цикла меняется сразу при перетаскивании",
+      "Пресеты анимации работают на цепочке костей"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "en": [
       "Web page export: draw and write notes on a frame, saved inside the page"
@@ -21,17 +36,6 @@
       "Копии ключей по Ctrl+Shift сохраняют кривые",
       "Кнопка First = last и в Graph",
       "Скрытые кости сохраняются в .spine"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "en": [
-      "Compensate Bones: the bones of transform constraints stay in place too",
-      "G into weights opens the Weights panel"
-    ],
-    "ru": [
-      "Компенсация Bones: кости Transform-констрейнтов тоже остаются на месте",
-      "G в правку весов открывает панель Weights"
     ]
   }
 ]
