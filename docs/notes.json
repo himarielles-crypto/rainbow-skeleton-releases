@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-16",
+    "en": [
+      "Functions: a smoother Ball, Drag swing after a stop, bakes without steps",
+      "Graph: the formulas of every selected bone",
+      "Edit Mesh: Trace Density, even Generate and Split edges",
+      "Faster drag in Animate with functions; First = last with an early last key"
+    ],
+    "ru": [
+      "Functions: плавнее Ball, swing у Drag после остановки, запекание без ступенек",
+      "Graph: формулы всех выбранных костей",
+      "Edit Mesh: Density в Trace, ровные Generate и Split edges",
+      "Быстрее перетаскивание в Animate с функциями; First = last и при раннем последнем ключе"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "en": [
       "Functions: Ball preset, a bouncing ball that squashes and stretches",
@@ -17,21 +32,6 @@
     ],
     "ru": [
       "Drag: хвост откидывается после удара, а не до него"
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "en": [
-      "Keys stay smooth when moved in time",
-      "Graph: a square key has broken handles; Alt breaks them at the loop seam too",
-      "Tint black is keyed together with the colour, the strip in Keys shows it",
-      "Export: .atlas.txt for Unity"
-    ],
-    "ru": [
-      "Ключи остаются плавными при сдвиге по времени",
-      "Graph: квадратный ключ — усики сломаны; Alt ломает их и на стыке цикла",
-      "Tint black ключится вместе с цветом, полоска в Keys его показывает",
-      "Экспорт: .atlas.txt для Unity"
     ]
   }
 ]
