@@ -2,6 +2,15 @@
   {
     "date": "2026-12-15",
     "en": [
+      "Drag: a tail swings after the hit, not before it"
+    ],
+    "ru": [
+      "Drag: хвост откидывается после удара, а не до него"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "en": [
       "Keys stay smooth when moved in time",
       "Graph: a square key has broken handles; Alt breaks them at the loop seam too",
       "Tint black is keyed together with the colour, the strip in Keys shows it",
@@ -27,15 +36,6 @@
       "Tune animation: размах шире вверх и вниз, двигается всё тело",
       "First = last: другой конец цикла меняется сразу при перетаскивании",
       "Пресеты анимации работают на цепочке костей"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "en": [
-      "Web page export: draw and write notes on a frame, saved inside the page"
-    ],
-    "ru": [
-      "Экспорт Web page: рисунки и надписи на кадре, сохраняются в самой странице"
     ]
   }
 ]
