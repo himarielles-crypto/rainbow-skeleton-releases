@@ -2,6 +2,17 @@
   {
     "date": "2026-12-15",
     "en": [
+      "Functions: Ball preset, a bouncing ball that squashes and stretches",
+      "My presets keep all the formulas of a bone"
+    ],
+    "ru": [
+      "Functions: пресет Ball — прыгающий мяч со сплющиванием и вытягиванием",
+      "Свои пресеты хранят все формулы кости"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "en": [
       "Drag: a tail swings after the hit, not before it"
     ],
     "ru": [
@@ -21,21 +32,6 @@
       "Graph: квадратный ключ — усики сломаны; Alt ломает их и на стыке цикла",
       "Tint black ключится вместе с цветом, полоска в Keys его показывает",
       "Экспорт: .atlas.txt для Unity"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "en": [
-      "Functions: Drag preset for cloth and hair; bones with the same formula are edited together",
-      "Tune animation: wider swing up and down, the whole body moves with it",
-      "First = last: the other end of the loop follows while you drag",
-      "Animation presets work on a chain of bones"
-    ],
-    "ru": [
-      "Functions: пресет Drag для ткани и волос; кости с одинаковой формулой правятся вместе",
-      "Tune animation: размах шире вверх и вниз, двигается всё тело",
-      "First = last: другой конец цикла меняется сразу при перетаскивании",
-      "Пресеты анимации работают на цепочке костей"
     ]
   }
 ]
