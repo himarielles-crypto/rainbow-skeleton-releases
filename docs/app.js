@@ -2,7 +2,7 @@
 // Support links: an empty one is not shown; all empty: the section says "Soon"
 const SUPPORT = { boosty: '', patreon: '', itch: '' };
 // The promo video: a file beside the page (video: 'video/promo.mp4') OR a YouTube video id; both empty: "Video soon"
-const VIDEO = { file: '', youtube: '' };
+const VIDEO = { file: '', youtube: 'Pm8oDe3WjzY' };
 // Pictures of the feature cards, e.g. rig: 'img/rig.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
 // The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
 const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
@@ -13,6 +13,7 @@ const SMALL = ['smallBranch', 'smallClip', 'smallImport', 'smallBars', 'smallMor
 const TEXT = {
   en: {
     tagline: 'Free editor for Spine 4.1 and 3.8 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
+    discord: 'Join Discord', discordText: 'Found a bug or have an idea? Tell us in Discord.',
     filesTitle: 'Works with your files',
     filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before. With your Spine installed, .spine projects open and save through it (Spine CLI).',
     step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
@@ -45,6 +46,7 @@ const TEXT = {
   },
   ru: {
     tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
+    discord: 'Присоединиться к Discord', discordText: 'Нашли ошибку или есть идея? Напишите нам в Discord.',
     filesTitle: 'Работает с вашими файлами',
     filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде. Если у вас установлен Spine, проекты .spine открываются и сохраняются через него (Spine CLI).',
     step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
@@ -185,6 +187,7 @@ if (VIDEO.file) {
   const f = el('iframe');
   f.src = 'https://www.youtube-nocookie.com/embed/' + VIDEO.youtube;
   f.title = 'Rainbow Skeleton'; f.allowFullscreen = true; f.loading = 'lazy';
+  f.referrerPolicy = 'strict-origin-when-cross-origin'; // YouTube refuses to play an embed that sends no referrer
   $('#video').replaceChildren(f);
 }
 
