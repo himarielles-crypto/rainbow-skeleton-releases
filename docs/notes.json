@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-17",
+    "en": [
+      "New keys button in the timeline header: the interpolation new keys get",
+      "Stepped between two equal keys becomes Linear when an edit makes them differ",
+      "Bone trails follow a drag and are easier to see on pictures",
+      "Help: Discord link for feedback and bugs"
+    ],
+    "ru": [
+      "Кнопка New keys в шапке таймлайна: интерполяция новых ключей",
+      "Stepped между равными ключами становится Linear, когда правка делает их разными",
+      "Траектории костей идут за перетаскиванием и лучше видны на картинках",
+      "Справка: ссылка на Discord для отзывов и ошибок"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "en": [
       "Smooth: the window always opens and says why when there is nothing to smooth"
@@ -21,17 +36,6 @@
       "Graph: формулы всех выбранных костей",
       "Edit Mesh: Density в Trace, ровные Generate и Split edges",
       "Быстрее перетаскивание в Animate с функциями; First = last и при раннем последнем ключе"
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "en": [
-      "Functions: Ball preset, a bouncing ball that squashes and stretches",
-      "My presets keep all the formulas of a bone"
-    ],
-    "ru": [
-      "Functions: пресет Ball — прыгающий мяч со сплющиванием и вытягиванием",
-      "Свои пресеты хранят все формулы кости"
     ]
   }
 ]
