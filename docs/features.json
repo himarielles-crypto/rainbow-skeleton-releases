@@ -1,5 +1,4 @@
 {
- "checked": "2026-12-02",
  "tiers": [
   {
    "id": "main",
@@ -659,18 +658,6 @@
         "name": "Package",
         "text": "Весь проект с картинками в одном файле.",
         "where": "меню ≡"
-       }
-      },
-      {
-       "en": {
-        "name": ".rbs next to .spine",
-        "text": "Keeps what does not fit into .spine.",
-        "where": "Save as .spine…"
-       },
-       "ru": {
-        "name": ".rbs рядом с .spine",
-        "text": "Сохраняет то, что не помещается в .spine.",
-        "where": "Save as .spine…"
        }
       }
      ]

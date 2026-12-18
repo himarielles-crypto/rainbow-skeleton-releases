@@ -1,14 +1,12 @@
-// The feature reference. Data: features.json, made by build.js from docs/RAINBOW_VS_SPINE.md and its _en copy
+// The feature reference. Data: features.json, made by build.js
 const TEXT = {
   en: {
     back: '← Home page', title: 'Feature list', licence: 'Licence', failed: 'The list could not be loaded.',
-    intro: 'Main features, handy in work, details. Mostly what Rainbow Skeleton adds to Spine or does differently. Each line: name, what it does, where it is in the program.',
-    checked: ' Compared with the Spine User Guide as of '
+    intro: 'Main features, handy in work, details. Each line: name, what it does, where it is in the program.'
   },
   ru: {
     back: '← На главную', title: 'Список возможностей', licence: 'Лицензия', failed: 'Не удалось загрузить список.',
-    intro: 'Главное, удобно в работе, подробности. В основном то, что Rainbow Skeleton добавляет к Spine или делает иначе. В строке: название, что делает, где в программе.',
-    checked: ' Сверено с Spine User Guide на '
+    intro: 'Главное, удобно в работе, подробности. В строке: название, что делает, где в программе.'
   }
 };
 
@@ -40,7 +38,7 @@ function row(entry) {
 
 function render() {
   const t = TEXT[lang];
-  $('#intro').textContent = failed ? t.failed : t.intro + (data && data.checked ? t.checked + data.checked + '.' : '');
+  $('#intro').textContent = failed ? t.failed : t.intro;
   if (!data) return;
   const link = (id, text) => {
     const a = el('a', '', text);

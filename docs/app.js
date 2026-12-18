@@ -3,7 +3,7 @@
 const SUPPORT = { boosty: '', patreon: '', itch: '' };
 // The promo video: a file beside the page (video: 'video/promo.mp4') OR a YouTube video id; both empty: "Video soon"
 const VIDEO = { file: '', youtube: 'yi_4dxvpqBU' };
-// Pictures of the feature cards, e.g. rig: 'img/rig.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
+// Pictures of the feature cards, e.g. rig: 'img/rig.webp' (16:9). Empty: the drawn placeholder. No game art, no other editor's example art.
 // The order is the order on the page (agreed with the user, 2026-12-18); the texts are the same in build.js
 const PICTURES = { functions: '', trails: '', plugins: '', export: '', images: '', transfer: '', rig: '', aianim: '', smooth: '' };
 // "Handy in work" under the cards: the lines [name, text] are `small` in TEXT
@@ -11,13 +11,13 @@ const PICTURES = { functions: '', trails: '', plugins: '', export: '', images: '
 // ═══════ Texts ═══════
 const TEXT = {
   en: {
-    tagline: 'Free editor for Spine 4.1 and 3.8 JSON', download: 'Download for Windows', videoSoon: 'Video soon',
+    tagline: 'Free 2D skeletal animation editor for JSON', download: 'Download for Windows', videoSoon: 'Video soon',
     discord: 'Join Discord', discordText: 'Found a bug or have an idea? Tell us in Discord.',
     filesTitle: 'Works with your files',
-    filesText: 'Open your Spine 4.1 or 3.8 JSON, edit, export — your game’s Spine runtime plays it as before. With your Spine installed, .spine projects open and save through it (Spine CLI).',
-    step1: 'Open', step1Text: 'Spine 4.1 or 3.8 JSON',
+    filesText: 'Open a skeleton JSON, edit it and export it back to JSON. The format is compatible with the Spine 4.1 and 3.8 runtimes, so your game plays it as before.',
+    step1: 'Open', step1Text: 'Skeleton JSON',
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
-    step3: 'Export', step3Text: 'Spine JSON for your game',
+    step3: 'Export', step3Text: 'JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
     functions: ['Animation with formulas', 'Sway, shake, a bouncing ball, following another bone. Describe the motion to a chatbot and it sends back formulas. Adjust the sliders, then bake it into ordinary keys.'],
     trails: ['Bone trajectories', 'The path of every bone is seen right on the skeleton, for several bones at once. You can see where the motion jerks.'],
@@ -46,13 +46,13 @@ const TEXT = {
     ]
   },
   ru: {
-    tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
+    tagline: 'Бесплатный редактор скелетной 2D-анимации в JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
     discord: 'Присоединиться к Discord', discordText: 'Нашли ошибку или есть идея? Напишите нам в Discord.',
     filesTitle: 'Работает с вашими файлами',
-    filesText: 'Откройте свой Spine 4.1 или 3.8 JSON, отредактируйте, экспортируйте — Spine-рантайм вашей игры играет его как прежде. Если у вас установлен Spine, проекты .spine открываются и сохраняются через него (Spine CLI).',
-    step1: 'Открыть', step1Text: 'Spine 4.1 или 3.8 JSON',
+    filesText: 'Откройте JSON скелета, отредактируйте и экспортируйте обратно в JSON. Формат совместим с рантаймами Spine 4.1 и 3.8, и игра играет его как прежде.',
+    step1: 'Открыть', step1Text: 'JSON скелета',
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
-    step3: 'Экспортировать', step3Text: 'Spine JSON для вашей игры',
+    step3: 'Экспортировать', step3Text: 'JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
     functions: ['Анимация формулами', 'Качание, тряска, мяч, движение вслед за другой костью. Опишите движение чат-боту, и он пришлёт формулы. Крутите ползунки, а в конце запекайте в обычные ключи.'],
     trails: ['Траектории костей', 'Путь каждой кости виден прямо на скелете, сразу для нескольких костей. Видно, где движение дёргается.'],
