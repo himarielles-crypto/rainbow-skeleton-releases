@@ -11,13 +11,13 @@ const PICTURES = { functions: '', trails: '', plugins: '', export: '', images: '
 // ═══════ Texts ═══════
 const TEXT = {
   en: {
-    tagline: 'Free 2D skeletal animation editor for JSON', download: 'Download for Windows', videoSoon: 'Video soon',
+    tagline: 'Free editor for 2D skeletal animation in JSON', download: 'Download for Windows', videoSoon: 'Video soon',
     discord: 'Join Discord', discordText: 'Found a bug or have an idea? Tell us in Discord.',
-    filesTitle: 'Works with your files',
-    filesText: 'Open a skeleton JSON, edit it and export it back to JSON. The format is compatible with the Spine 4.1 and 3.8 runtimes, so your game plays it as before.',
-    step1: 'Open', step1Text: 'Skeleton JSON',
+    filesTitle: 'How it works',
+    filesText: 'Rainbow Skeleton opens and saves skeletal animation in JSON compatible with the Spine 4.1 and 3.8 runtimes. If your game already uses one of these runtimes, animations from the editor work in it as they are.',
+    step1: 'Open', step1Text: 'Animation in JSON',
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
-    step3: 'Export', step3Text: 'JSON for your game',
+    step3: 'Export', step3Text: 'JSON for the Spine 4.1 or 3.8 runtime',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
     functions: ['Animation with formulas', 'Sway, shake, a bouncing ball, following another bone. Describe the motion to a chatbot and it sends back formulas. Adjust the sliders, then bake it into ordinary keys.'],
     trails: ['Bone trajectories', 'The path of every bone is seen right on the skeleton, for several bones at once. You can see where the motion jerks.'],
@@ -46,13 +46,13 @@ const TEXT = {
     ]
   },
   ru: {
-    tagline: 'Бесплатный редактор скелетной 2D-анимации в JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
+    tagline: 'Бесплатный редактор 2D-скелетной анимации в формате JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
     discord: 'Присоединиться к Discord', discordText: 'Нашли ошибку или есть идея? Напишите нам в Discord.',
-    filesTitle: 'Работает с вашими файлами',
-    filesText: 'Откройте JSON скелета, отредактируйте и экспортируйте обратно в JSON. Формат совместим с рантаймами Spine 4.1 и 3.8, и игра играет его как прежде.',
-    step1: 'Открыть', step1Text: 'JSON скелета',
+    filesTitle: 'Как это работает',
+    filesText: 'Rainbow Skeleton открывает и сохраняет скелетную анимацию в формате JSON, совместимом с рантаймами Spine 4.1 и 3.8. Если ваша игра уже использует один из этих рантаймов, анимации из редактора подключаются к ней без доработок.',
+    step1: 'Открыть', step1Text: 'Анимация в формате JSON',
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
-    step3: 'Экспортировать', step3Text: 'JSON для вашей игры',
+    step3: 'Экспортировать', step3Text: 'JSON для рантайма Spine 4.1 или 3.8',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
     functions: ['Анимация формулами', 'Качание, тряска, мяч, движение вслед за другой костью. Опишите движение чат-боту, и он пришлёт формулы. Крутите ползунки, а в конце запекайте в обычные ключи.'],
     trails: ['Траектории костей', 'Путь каждой кости виден прямо на скелете, сразу для нескольких костей. Видно, где движение дёргается.'],
