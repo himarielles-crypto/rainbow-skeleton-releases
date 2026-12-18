@@ -7,53 +7,18 @@
    "ru": "Главное",
    "groups": [
     {
-     "id": "plugins",
-     "en": "Your own plugins, written by AI",
-     "ru": "Свои плагины от нейросети",
-     "items": [
-      {
-       "ru": {
-        "name": "Плагины от нейронки",
-        "text": "опишите задачу, и чат-бот напишет плагин (в гайде Spine плагины и скрипты есть только для графических редакторов, внутри Spine их нет)",
-        "where": "панель Plugins"
-       },
-       "en": {
-        "name": "AI-written plugins",
-        "text": "describe a task and a chatbot writes the plugin (the Spine guide has plugins and scripts for graphics editors only, none inside Spine)",
-        "where": "Plugins panel"
-       }
-      },
-      {
-       "ru": {
-        "name": "Панель плагина",
-        "text": "у плагина свои настройки, результат виден сразу",
-        "where": "панель Plugins"
-       },
-       "en": {
-        "name": "Plugin panel",
-        "text": "a plugin has its own settings, the result is seen at once",
-        "where": "Plugins panel"
-       }
-      },
-      {
-       "ru": {
-        "name": "Particles",
-        "text": "встроенные частицы: кости с ключами, играют в любом рантайме Spine (в гайде Spine частицы — только в игре, через события и точки)",
-        "where": "панель Plugins"
-       },
-       "en": {
-        "name": "Particles",
-        "text": "particles built in, as bones with keys that play in any Spine runtime (in the Spine guide particles are made in the game only, through events and points)",
-        "where": "Plugins panel"
-       }
-      }
-     ]
-    },
-    {
      "id": "functions",
-     "en": "Parametric animation",
-     "ru": "Параметрическая анимация",
+     "en": "Animation with formulas",
+     "ru": "Анимация формулами",
      "items": [
+      {
+       "en": {
+        "text": "Sway, shake, a bouncing ball, following another bone. Describe the motion to a chatbot and it sends back formulas. Adjust the sliders, then bake it into ordinary keys."
+       },
+       "ru": {
+        "text": "Качание, тряска, мяч, движение вслед за другой костью. Опишите движение чат-боту, и он пришлёт формулы. Крутите ползунки, а в конце запекайте в обычные ключи."
+       }
+      },
       {
        "ru": {
         "name": "Functions",
@@ -153,10 +118,264 @@
      ]
     },
     {
-     "id": "aianim",
-     "en": "Animation from words or video",
-     "ru": "Анимация по описанию или из видео",
+     "id": "trails",
+     "en": "Bone trajectories",
+     "ru": "Траектории костей",
      "items": [
+      {
+       "en": {
+        "text": "The path of every bone is seen right on the skeleton, for several bones at once. You can see where the motion jerks."
+       },
+       "ru": {
+        "text": "Путь каждой кости виден прямо на скелете, сразу для нескольких костей. Видно, где движение дёргается."
+       }
+      },
+      {
+       "ru": {
+        "name": "Trail кости",
+        "text": "путь конца кости за всю анимацию, точка в текущем кадре; сразу для нескольких костей (в гайде Spine такого нет, только Ghosting)",
+        "where": "Properties кости, Animate"
+       },
+       "en": {
+        "name": "Bone Trail",
+        "text": "path of the bone tip over the whole animation, a dot at the current frame; several bones at once (the Spine guide has nothing like it, only Ghosting)",
+        "where": "bone Properties, Animate"
+       }
+      }
+     ]
+    },
+    {
+     "id": "plugins",
+     "en": "Your own plugins",
+     "ru": "Свои плагины",
+     "items": [
+      {
+       "en": {
+        "text": "Tell a chatbot what you need and it writes a plugin with a settings panel. Particles are already built in."
+       },
+       "ru": {
+        "text": "Опишите чат-боту, что нужно, и он напишет плагин с панелью настроек. Частицы уже встроены."
+       }
+      },
+      {
+       "ru": {
+        "name": "Плагины от нейронки",
+        "text": "опишите задачу, и чат-бот напишет плагин (в гайде Spine плагины и скрипты есть только для графических редакторов, внутри Spine их нет)",
+        "where": "панель Plugins"
+       },
+       "en": {
+        "name": "AI-written plugins",
+        "text": "describe a task and a chatbot writes the plugin (the Spine guide has plugins and scripts for graphics editors only, none inside Spine)",
+        "where": "Plugins panel"
+       }
+      },
+      {
+       "ru": {
+        "name": "Панель плагина",
+        "text": "у плагина свои настройки, результат виден сразу",
+        "where": "панель Plugins"
+       },
+       "en": {
+        "name": "Plugin panel",
+        "text": "a plugin has its own settings, the result is seen at once",
+        "where": "Plugins panel"
+       }
+      },
+      {
+       "ru": {
+        "name": "Particles",
+        "text": "встроенные частицы: кости с ключами, играют в любом рантайме Spine (в гайде Spine частицы — только в игре, через события и точки)",
+        "where": "панель Plugins"
+       },
+       "en": {
+        "name": "Particles",
+        "text": "particles built in, as bones with keys that play in any Spine runtime (in the Spine guide particles are made in the game only, through events and points)",
+        "where": "Plugins panel"
+       }
+      }
+     ]
+    },
+    {
+     "id": "export",
+     "en": "Animation in one .html file",
+     "ru": "Анимация в одном файле .html",
+     "items": [
+      {
+       "en": {
+        "text": "Opens in any browser. Draw and write notes right on the frame and send it to a client or your team."
+       },
+       "ru": {
+        "text": "Открывается в любом браузере. Рисуйте и пишите правки прямо на кадре и отправляйте заказчику или команде."
+       }
+      },
+      {
+       "ru": {
+        "name": "Export > Web page",
+        "text": "один .html, играет анимации в любом браузере; заметки на кадре (рисунок и текст) сохраняются в самой странице",
+        "where": "Export"
+       },
+       "en": {
+        "name": "Export > Web page",
+        "text": "a single .html that plays the animations in any browser; notes on a frame (drawing and text) are kept in the page itself",
+        "where": "Export"
+       }
+      }
+     ]
+    },
+    {
+     "id": "images",
+     "en": "Pictures right in the editor",
+     "ru": "Картинки прямо в редакторе",
+     "items": [
+      {
+       "en": {
+        "text": "Paint and fix them without leaving the program."
+       },
+       "ru": {
+        "text": "Рисуйте и правьте, не выходя из программы."
+       }
+      },
+      {
+       "ru": {
+        "name": "Image editor",
+        "text": "кисть, ластик, пипетка, размер холста",
+        "where": "Quick edit…, Images"
+       },
+       "en": {
+        "name": "Image editor",
+        "text": "brush, eraser, eyedropper, canvas size",
+        "where": "Quick edit…, Images"
+       }
+      },
+      {
+       "ru": {
+        "name": "Новая картинка",
+        "text": "пустой растр сразу на кость или слот",
+        "where": "New image…"
+       },
+       "en": {
+        "name": "New image",
+        "text": "an empty raster straight onto a bone or slot",
+        "where": "New image…"
+       }
+      },
+      {
+       "ru": {
+        "name": "Edit… во внешней программе",
+        "text": "каждое сохранение обновляет скелет",
+        "where": "Properties, Images"
+       },
+       "en": {
+        "name": "Edit… in an external program",
+        "text": "every save updates the skeleton",
+        "where": "Properties, Images"
+       }
+      }
+     ]
+    },
+    {
+     "id": "transfer",
+     "en": "Motion transfer",
+     "ru": "Перенос движения",
+     "items": [
+      {
+       "en": {
+        "text": "Save the motion of one bone chain and put it onto another."
+       },
+       "ru": {
+        "text": "Сохраните движение одной цепочки костей и наденьте его на другую."
+       }
+      },
+      {
+       "ru": {
+        "name": "Animation presets",
+        "text": "ключи цепочки костей переносятся на другую цепочку",
+        "where": "Motion > Presets"
+       },
+       "en": {
+        "name": "Animation presets",
+        "text": "the keys of a bone chain are transferred to another chain",
+        "where": "Motion > Presets"
+       }
+      },
+      {
+       "ru": {
+        "name": "Fit length",
+        "text": "растягивает пресет на нужную длину",
+        "where": "Presets"
+       },
+       "en": {
+        "name": "Fit length",
+        "text": "stretches a preset to the length you need",
+        "where": "Presets"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rig",
+     "en": "Quick rig adjustment",
+     "ru": "Быстрая подгонка рига",
+     "items": [
+      {
+       "en": {
+        "text": "Rotation, bone length and the knee are set in one mouse drag."
+       },
+       "ru": {
+        "text": "Поворот, длина кости и колено ставятся одним движением мыши."
+       }
+      },
+      {
+       "ru": {
+        "name": "Alt+drag кости",
+        "text": "конец идёт за мышью: поворот и длина сразу",
+        "where": "Viewport"
+       },
+       "en": {
+        "name": "Alt+drag a bone",
+        "text": "the tip follows the mouse: rotation and length at once",
+        "where": "Viewport"
+       }
+      },
+      {
+       "ru": {
+        "name": "Колено",
+        "text": "Alt+drag двух костей цепочки, концы на месте",
+        "where": "Viewport"
+       },
+       "en": {
+        "name": "Knee",
+        "text": "Alt+drag two bones of a chain, the ends stay in place",
+        "where": "Viewport"
+       }
+      },
+      {
+       "ru": {
+        "name": "Fix зазора в колене",
+        "text": "сводит несостыкованные бедро и голень",
+        "where": "кнопка в сообщении"
+       },
+       "en": {
+        "name": "Fix knee gap",
+        "text": "joins a thigh and a shin that do not meet",
+        "where": "button in the message"
+       }
+      }
+     ]
+    },
+    {
+     "id": "aianim",
+     "en": "Animation from video or words",
+     "ru": "Анимация из видео и по словам",
+     "items": [
+      {
+       "en": {
+        "text": "Film a person, and the skeleton repeats the motion. Or describe an animation to a chatbot and it sends back keys."
+       },
+       "ru": {
+        "text": "Снимите человека на видео, и скелет повторит движение. Или опишите анимацию чат-боту, и он пришлёт ключи."
+       }
+      },
       {
        "ru": {
         "name": "Copy task + Paste answer",
@@ -184,53 +403,18 @@
      ]
     },
     {
-     "id": "transfer",
-     "en": "Move motion around",
-     "ru": "Перенос движения",
-     "items": [
-      {
-       "ru": {
-        "name": "Animation presets",
-        "text": "ключи цепочки костей переносятся на другую цепочку",
-        "where": "Motion > Presets"
-       },
-       "en": {
-        "name": "Animation presets",
-        "text": "the keys of a bone chain are transferred to another chain",
-        "where": "Motion > Presets"
-       }
-      },
-      {
-       "ru": {
-        "name": "Fit length",
-        "text": "растягивает пресет на нужную длину",
-        "where": "Presets"
-       },
-       "en": {
-        "name": "Fit length",
-        "text": "stretches a preset to the length you need",
-        "where": "Presets"
-       }
-      },
-      {
-       "ru": {
-        "name": "Merge the root into the parent bone",
-        "text": "кости из файла садятся прямо на выбранную кость",
-        "where": "Import skeleton…"
-       },
-       "en": {
-        "name": "Merge the root into the parent bone",
-        "text": "bones from a file are attached directly to the selected bone",
-        "where": "Import skeleton…"
-       }
-      }
-     ]
-    },
-    {
      "id": "smooth",
-     "en": "Smooth and improve an animation",
-     "ru": "Сглаживание и улучшение анимации",
+     "en": "Smoothing and polish",
+     "ru": "Сглаживание и доводка",
      "items": [
+      {
+       "en": {
+        "text": "Smooth removes jitter and extra keys. Tune makes a swing wider and a hit snappier."
+       },
+       "ru": {
+        "text": "Smooth убирает дрожь и лишние ключи. Tune делает замах шире, а удар резче."
+       }
+      },
       {
        "ru": {
         "name": "Smooth…",
@@ -316,111 +500,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "rig",
-     "en": "Quick rig adjustment",
-     "ru": "Быстрая адаптация рига",
-     "items": [
-      {
-       "ru": {
-        "name": "Alt+drag кости",
-        "text": "конец идёт за мышью: поворот и длина сразу",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Alt+drag a bone",
-        "text": "the tip follows the mouse: rotation and length at once",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Колено",
-        "text": "Alt+drag двух костей цепочки, концы на месте",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Knee",
-        "text": "Alt+drag two bones of a chain, the ends stay in place",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Fix зазора в колене",
-        "text": "сводит несостыкованные бедро и голень",
-        "where": "кнопка в сообщении"
-       },
-       "en": {
-        "name": "Fix knee gap",
-        "text": "joins a thigh and a shin that do not meet",
-        "where": "button in the message"
-       }
-      }
-     ]
-    },
-    {
-     "id": "images",
-     "en": "Pictures right in the editor",
-     "ru": "Картинки прямо в редакторе",
-     "items": [
-      {
-       "ru": {
-        "name": "Image editor",
-        "text": "кисть, ластик, пипетка, размер холста",
-        "where": "Quick edit…, Images"
-       },
-       "en": {
-        "name": "Image editor",
-        "text": "brush, eraser, eyedropper, canvas size",
-        "where": "Quick edit…, Images"
-       }
-      },
-      {
-       "ru": {
-        "name": "Новая картинка",
-        "text": "пустой растр сразу на кость или слот",
-        "where": "New image…"
-       },
-       "en": {
-        "name": "New image",
-        "text": "an empty raster straight onto a bone or slot",
-        "where": "New image…"
-       }
-      },
-      {
-       "ru": {
-        "name": "Edit… во внешней программе",
-        "text": "каждое сохранение обновляет скелет",
-        "where": "Properties, Images"
-       },
-       "en": {
-        "name": "Edit… in an external program",
-        "text": "every save updates the skeleton",
-        "where": "Properties, Images"
-       }
-      }
-     ]
-    },
-    {
-     "id": "export",
-     "en": "Show your animation anywhere",
-     "ru": "Покажите анимацию где угодно",
-     "items": [
-      {
-       "ru": {
-        "name": "Export > Web page",
-        "text": "один .html, играет анимации в любом браузере; заметки на кадре (рисунок и текст) сохраняются в самой странице",
-        "where": "Export"
-       },
-       "en": {
-        "name": "Export > Web page",
-        "text": "a single .html that plays the animations in any browser; notes on a frame (drawing and text) are kept in the page itself",
-        "where": "Export"
-       }
-      }
-     ]
     }
    ]
   },
@@ -434,170 +513,158 @@
      "items": [
       {
        "en": {
-        "name": "Copy a bone branch",
-        "text": "a whole bone branch is copied together with its constraints",
-        "where": "Ctrl+D"
-       },
-       "ru": {
-        "name": "Копия ветви костей",
-        "text": "ветвь костей копируется целиком вместе с констрейнтами",
-        "where": "Ctrl+D"
-       }
-      },
-      {
-       "ru": {
-        "name": "Автоклиппинг с отверстиями",
-        "text": "маска клиппинга делается по картинке сама, вместе с отверстиями",
-        "where": "Edit Clipping > Trace"
-       },
-       "en": {
-        "name": "Auto clipping with holes",
-        "text": "the clipping mask is made from a picture by itself, holes included",
-        "where": "Edit Clipping > Trace"
-       }
-      },
-      {
-       "en": {
-        "name": "Import skeletons with animations",
-        "text": "another skeleton comes in together with its animations",
-        "where": "Import skeleton…"
-       },
-       "ru": {
-        "name": "Импорт скелетов с анимациями",
-        "text": "другой скелет добавляется вместе с анимациями",
-        "where": "Import skeleton…"
-       }
-      },
-      {
-       "ru": {
-        "name": "Полосы на таймлайне",
-        "text": "на таймлайне видны изменения ключей трансформации, переключения аттачментов и цвета",
-        "where": "Keys"
-       },
-       "en": {
-        "name": "Timeline bars",
-        "text": "the timeline shows how transform keys change, attachment switches and colour",
-        "where": "Keys"
-       }
-      },
-      {
-       "en": {
-        "name": "Smooth Keys / Graph switch",
-        "text": "the timeline and the graph change into each other with a transition",
-        "where": "timeline"
-       },
-       "ru": {
-        "name": "Плавный переход Keys / Graph",
-        "text": "таймлайн и график переключаются с переходом",
-        "where": "таймлайн"
-       }
-      },
-      {
-       "ru": {
-        "name": "Прозрачность",
-        "text": "меняется свайпом мыши по семплу цвета — ключ ставится сам",
-        "where": "панель Transform"
-       },
-       "en": {
-        "name": "Alpha",
-        "text": "changes by swiping the mouse across the colour swatch — the key is set for you",
-        "where": "Transform panel"
-       }
-      },
-      {
-       "en": {
-        "name": "Soft selection with Alt",
-        "text": "Alt while dragging vertices",
-        "where": "Viewport"
-       },
-       "ru": {
-        "name": "Мягкое выделение с Alt",
-        "text": "Alt при перетаскивании вершин",
-        "where": "Viewport"
-       }
-      },
-      {
-       "en": {
-        "name": "Colour of several keys",
-        "text": "changes in all the picked keys at once",
-        "where": "Adjust"
-       },
-       "ru": {
-        "name": "Цвет нескольких ключей",
-        "text": "меняется сразу у всех выбранных",
-        "where": "Adjust"
-       }
-      },
-      {
-       "en": {
         "name": "Key by double click",
-        "text": "double click a timeline row puts a key, double click a key removes it",
+        "text": "Double click a row to put a key, double click a key to remove it.",
         "where": "Keys"
        },
        "ru": {
         "name": "Ключ двойным кликом",
-        "text": "двойной клик по строке ставит ключ, по ключу — убирает",
+        "text": "Двойной клик по строке ставит ключ, двойной клик по ключу убирает его.",
         "where": "Keys"
        }
       },
       {
-       "ru": {
-        "name": "Кривые",
-        "text": "готовые и свои кривые прямо в меню по правому клику на ключе",
-        "where": "правый клик по ключу"
-       },
        "en": {
-        "name": "Curves",
-        "text": "ready-made and your own curves right in the right-click menu of a key",
+        "name": "Curves by pictures",
+        "text": "Pick the interpolation by its picture right in the key’s menu. Your own curves are saved for all projects.",
         "where": "right click a key"
+       },
+       "ru": {
+        "name": "Кривые по картинкам",
+        "text": "Нужную интерполяцию выбираете по картинкам прямо в меню ключа. Свои кривые сохраняются для всех проектов.",
+        "where": "правый клик по ключу"
        }
       },
       {
-       "ru": {
-        "name": "World",
-        "text": "показывает мировые координаты кости",
-        "where": "кнопка в Graph"
-       },
        "en": {
-        "name": "World",
-        "text": "shows the world coordinates of a bone",
-        "where": "button in Graph"
+        "name": "Auto clipping",
+        "text": "The mask is made from the picture by itself, holes included.",
+        "where": "Edit Clipping > Trace"
+       },
+       "ru": {
+        "name": "Автоклиппинг",
+        "text": "Маска строится по картинке сама, вместе с дырками.",
+        "where": "Edit Clipping > Trace"
        }
       },
       {
-       "ru": {
-        "name": "Onion",
-        "text": "статичный Onion skin для выбранного фрагмента анимации",
-        "where": "строка Onion, Animate"
-       },
        "en": {
-        "name": "Onion",
-        "text": "static onion skin for a chosen stretch of the animation",
-        "where": "Onion row, Animate"
+        "name": "Copy a bone branch",
+        "text": "The whole branch is copied together with its constraints.",
+        "where": "Ctrl+D"
+       },
+       "ru": {
+        "name": "Копия ветви костей",
+        "text": "Вся ветвь копируется вместе с констрейнами.",
+        "where": "Ctrl+D"
        }
       },
       {
-       "ru": {
-        "name": "Распутывание меша",
-        "text": "распутывает меш",
-        "where": "Properties меша, Animate"
-       },
        "en": {
-        "name": "Untangle a mesh",
-        "text": "untangles a mesh",
+        "name": "Freeze frame in Preview",
+        "text": "Stop on any frame and edit the skeleton: the result is seen at once.",
+        "where": "Preview panel"
+       },
+       "ru": {
+        "name": "Стоп-кадр в Preview",
+        "text": "Остановитесь на любом кадре и правьте скелет: результат виден сразу.",
+        "where": "панель Preview"
+       }
+      },
+      {
+       "en": {
+        "name": "Relative",
+        "text": "Move a bone, and all its keys in the animation move with it.",
+        "where": "toolbar, Animate"
+       },
+       "ru": {
+        "name": "Relative",
+        "text": "Сдвиньте кость, и все её ключи в анимации сдвинутся вместе с ней.",
+        "where": "тулбар, Animate"
+       }
+      },
+      {
+       "en": {
+        "name": "First = last",
+        "text": "Edit the start of a loop, and the end changes by itself.",
+        "where": "timeline header"
+       },
+       "ru": {
+        "name": "First = last",
+        "text": "Правите начало цикла, и конец меняется сам.",
+        "where": "заголовок таймлайна"
+       }
+      },
+      {
+       "en": {
+        "name": "Timeline bars",
+        "text": "See where keys change the value, where pictures and colour switch.",
+        "where": "Keys"
+       },
+       "ru": {
+        "name": "Полосы на таймлайне",
+        "text": "Видно, где ключи меняют значение, где переключаются картинки и цвет.",
+        "where": "Keys"
+       }
+      },
+      {
+       "en": {
+        "name": "Alpha by swipe",
+        "text": "Swipe the mouse across the colour swatch, and the key is set by itself.",
+        "where": "Transform panel"
+       },
+       "ru": {
+        "name": "Прозрачность свайпом",
+        "text": "Проведите мышью по образцу цвета, и ключ поставится сам.",
+        "where": "панель Transform"
+       }
+      },
+      {
+       "en": {
+        "name": "Soft selection",
+        "text": "Hold Alt and drag vertices: the neighbouring vertices follow.",
+        "where": "Viewport"
+       },
+       "ru": {
+        "name": "Мягкое выделение",
+        "text": "Зажмите Alt и тяните вершины: соседние вершины пойдут следом.",
+        "where": "Viewport"
+       }
+      },
+      {
+       "en": {
+        "name": "Mesh past the picture edge",
+        "text": "A mesh can reach past the edge of the picture, the margins are added by themselves.",
+        "where": "leaving Edit Mesh"
+       },
+       "ru": {
+        "name": "Меш за краем картинки",
+        "text": "Меш можно вывести за край картинки, поля добавятся сами.",
+        "where": "выход из Edit Mesh"
+       }
+      },
+      {
+       "en": {
+        "name": "Weight transfer",
+        "text": "Weights move to any other bone, even one not bound yet.",
+        "where": "double click a bone, Weights"
+       },
+       "ru": {
+        "name": "Перенос весов",
+        "text": "Веса переходят на любую другую кость, даже на ещё не привязанную.",
+        "where": "двойной клик по кости, Weights"
+       }
+      },
+      {
+       "en": {
+        "name": "Untangle",
+        "text": "Untangles a twisted mesh with one button.",
         "where": "mesh Properties, Animate"
-       }
-      },
-      {
-       "ru": {
-        "name": "Линейки и направляющие",
-        "text": "вытягиваются из линеек, сохраняются в файле",
-        "where": "линейки"
        },
-       "en": {
-        "name": "Rulers and guides",
-        "text": "guides are pulled from the rulers and saved in the file",
-        "where": "rulers"
+       "ru": {
+        "name": "Untangle",
+        "text": "Распутывает перекрученный меш одной кнопкой.",
+        "where": "Properties меша, Animate"
        }
       },
       {
@@ -611,102 +678,6 @@
         "text": "size and softness with the mouse (Spine has soft selection itself)",
         "where": "Alt+right button"
        }
-      },
-      {
-       "ru": {
-        "name": "Adjust шире",
-        "text": "ещё Deform, порядок рисования, цвет (в Spine описаны только кости)",
-        "where": "Alt+Z"
-       },
-       "en": {
-        "name": "Wider Adjust",
-        "text": "also Deform, draw order, colour (the Spine guide describes bones only)",
-        "where": "Alt+Z"
-       }
-      },
-      {
-       "ru": {
-        "name": "Справка по панелям",
-        "text": "справка по каждой панели, на русском и английском",
-        "where": "?, F1"
-       },
-       "en": {
-        "name": "Help by panel",
-        "text": "help for every panel, in Russian and English",
-        "where": "?, F1"
-       }
-      },
-      {
-       "ru": {
-        "name": "Строка скинов",
-        "text": "переключение скина прямо во вьюпорте",
-        "where": "левый нижний угол"
-       },
-       "en": {
-        "name": "Skin bar",
-        "text": "switches the skin right in the viewport",
-        "where": "lower left corner"
-       }
-      },
-      {
-       "ru": {
-        "name": "Средний клик",
-        "text": "прячет и показывает боковые панели",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Middle click",
-        "text": "hides and shows the side panels",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Стоп-кадр в Preview",
-        "text": "остановиться на любом кадре и править (в гайде Spine у Preview нет паузы и выбора кадра)",
-        "where": "панель Preview"
-       },
-       "en": {
-        "name": "Freeze frame in Preview",
-        "text": "stop on any frame and edit (the Spine guide describes no pause or frame choice in Preview)",
-        "where": "Preview panel"
-       }
-      },
-      {
-       "ru": {
-        "name": "Двойной клик по пустому месту",
-        "text": "Setup ⇄ Animate (в Spine это снятие выделения)",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Double click on empty space",
-        "text": "Setup ⇄ Animate (in Spine this deselects)",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Alt+click",
-        "text": "выделяются только кости",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Alt+click",
-        "text": "selects bones only",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Протяжка по точкам видимости",
-        "text": "переключает сразу несколько строк",
-        "where": "дерево"
-       },
-       "en": {
-        "name": "Drag across visibility dots",
-        "text": "toggles several rows at once",
-        "where": "tree"
-       }
       }
      ]
     }
@@ -718,223 +689,128 @@
    "ru": "Подробности",
    "groups": [
     {
-     "id": "s1",
-     "en": "Viewport and tools",
-     "ru": "Viewport и инструменты",
+     "id": "animation",
+     "en": "Animation",
+     "ru": "Анимация",
      "items": [
       {
-       "ru": {
-        "name": "Relative",
-        "text": "правка кости сдвигает все ключи канала без их выделения",
-        "where": "тулбар, Animate"
-       },
        "en": {
-        "name": "Relative",
-        "text": "editing a bone shifts all keys of the channel without selecting them",
-        "where": "toolbar, Animate"
+        "name": "Onion for a stretch",
+        "text": "Silhouettes are shown only for the chosen part of the animation.",
+        "where": "Onion row, Animate"
+       },
+       "ru": {
+        "name": "Onion на отрезке",
+        "text": "Силуэты показываются только на выбранном куске анимации.",
+        "where": "строка Onion, Animate"
        }
       },
       {
-       "ru": {
-        "name": "Trail кости",
-        "text": "путь конца кости за всю анимацию, точка в текущем кадре; сразу для нескольких костей (в гайде Spine такого нет, только Ghosting)",
-        "where": "Properties кости, Animate"
-       },
        "en": {
-        "name": "Bone Trail",
-        "text": "path of the bone tip over the whole animation, a dot at the current frame; several bones at once (the Spine guide has nothing like it, only Ghosting)",
-        "where": "bone Properties, Animate"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s2",
-     "en": "Bones and tree",
-     "ru": "Кости и дерево",
-     "items": [
-      {
-       "ru": {
-        "name": "Стрелки порядка слотов",
-        "text": "откуда переехал слот на выбранном ключе",
-        "where": "дерево, режим Slots"
+        "name": "Stepped turns into Linear",
+        "text": "When the keys are no longer equal, the step becomes a smooth transition by itself.",
+        "where": ""
        },
-       "en": {
-        "name": "Slot order arrows",
-        "text": "where a slot moved from at the selected key",
-        "where": "tree, Slots mode"
+       "ru": {
+        "name": "Stepped сам становится Linear",
+        "text": "Если ключи перестали быть равными, ступенька сама превращается в плавный переход.",
+        "where": ""
        }
       },
       {
-       "ru": {
-        "name": "Transform skeleton…",
-        "text": "сдвиг, поворот, масштаб всего скелета в данных",
-        "where": "Properties скелета"
-       },
        "en": {
-        "name": "Transform skeleton…",
-        "text": "moves, rotates, scales the whole skeleton in the data",
-        "where": "skeleton Properties"
+        "name": "Wider Adjust",
+        "text": "Also changes deform, draw order and colour smoothly.",
+        "where": "Alt+Z"
+       },
+       "ru": {
+        "name": "Adjust шире",
+        "text": "Плавно меняет ещё деформацию, порядок рисования и цвет.",
+        "where": "Alt+Z"
        }
       },
       {
-       "ru": {
-        "name": "Shape: Arm",
-        "text": "кости нулевой длины даёт длину и форму плеча",
-        "where": "Properties кости"
-       },
        "en": {
-        "name": "Shape: Arm",
-        "text": "gives a zero-length bone a length and an arm shape",
-        "where": "bone Properties"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s3",
-     "en": "Meshes, weights and images",
-     "ru": "Меши, веса и картинки",
-     "items": [
-      {
-       "ru": {
-        "name": "Split edges",
-        "text": "вершина в середине каждого ребра, повтор делит снова",
-        "where": "Edit Mesh > Generate"
-       },
-       "en": {
-        "name": "Split edges",
-        "text": "a vertex in the middle of every edge, repeat to split again",
-        "where": "Edit Mesh > Generate"
-       }
-      },
-      {
-       "ru": {
-        "name": "Grid / Spacing",
-        "text": "сетка вершин с заданным шагом",
-        "where": "Edit Mesh"
-       },
-       "en": {
-        "name": "Grid / Spacing",
-        "text": "a grid of vertices with a given step",
-        "where": "Edit Mesh"
-       }
-      },
-      {
-       "ru": {
-        "name": "Меш за краем картинки",
-        "text": "меш можно вывести за край картинки",
-        "where": "выход из Edit Mesh"
-       },
-       "en": {
-        "name": "Mesh past the picture edge",
-        "text": "a mesh can reach past the edge of its picture",
-        "where": "leaving Edit Mesh"
-       }
-      },
-      {
-       "ru": {
-        "name": "Перенос весов на другую кость",
-        "text": "в том числе не привязанную (в Spine Swap меняет две привязанные)",
-        "where": "двойной клик по кости, Weights"
-       },
-       "en": {
-        "name": "Move weights to another bone",
-        "text": "including a bone that is not bound (in Spine, Swap exchanges two bound bones)",
-        "where": "double click a bone, Weights"
-       }
-      },
-      {
-       "ru": {
-        "name": "Clean up images…",
-        "text": "удаляет невидимые вложения и лишние файлы",
-        "where": "Properties скелета"
-       },
-       "en": {
-        "name": "Clean up images…",
-        "text": "removes invisible attachments and unused files",
-        "where": "skeleton Properties"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s5",
-     "en": "Keys and timeline",
-     "ru": "Ключи и таймлайн",
-     "items": [
-      {
-       "ru": {
-        "name": "Parent bone",
-        "text": "добавляет ряды кости к выбранным слотам и вложениям, и наоборот",
-        "where": "заголовок Keys"
-       },
-       "en": {
-        "name": "Parent bone",
-        "text": "adds the bone's rows to the selected slots and attachments, and the other way round",
+        "name": "Bone and slot rows together",
+        "text": "One button adds the rows of their bones to the selected slots, and the other way round.",
         "where": "Keys header"
+       },
+       "ru": {
+        "name": "Ряды кости и слота вместе",
+        "text": "Одной кнопкой к выбранным слотам добавляются ряды их костей, и наоборот.",
+        "where": "заголовок Keys"
        }
       },
       {
-       "ru": {
-        "name": "Маркеры",
-        "text": "свои у каждой анимации, не экспортируются",
-        "where": "двойной клик по линейке"
-       },
        "en": {
         "name": "Markers",
-        "text": "each animation has its own, not exported",
+        "text": "Each animation has its own marks on the ruler, they do not go into the game.",
         "where": "double click the ruler"
+       },
+       "ru": {
+        "name": "Маркеры",
+        "text": "У каждой анимации свои пометки на линейке, в игру они не уходят.",
+        "where": "двойной клик по линейке"
        }
       },
       {
-       "ru": {
-        "name": "First = last",
-        "text": "правка одного края цикла идёт и на другой",
-        "where": "заголовок таймлайна"
-       },
        "en": {
-        "name": "First = last",
-        "text": "editing one end of a loop edits the other too",
-        "where": "timeline header"
+        "name": "Colour of several keys",
+        "text": "Changes in all the selected keys at once.",
+        "where": "Adjust"
+       },
+       "ru": {
+        "name": "Цвет нескольких ключей",
+        "text": "Меняется сразу во всех выбранных ключах.",
+        "where": "Adjust"
        }
-      }
-     ]
-    },
-    {
-     "id": "s6",
-     "en": "Graph",
-     "ru": "Graph",
-     "items": [
+      },
       {
-       "ru": {
-        "name": "Normalize",
-        "text": "кривые разного размаха видны вместе",
-        "where": "кнопка в Graph"
+       "en": {
+        "name": "Smooth Keys / Graph switch",
+        "text": "The timeline and the graph flow into each other.",
+        "where": "timeline"
        },
+       "ru": {
+        "name": "Плавный переход Keys / Graph",
+        "text": "Таймлайн и график перетекают друг в друга.",
+        "where": "таймлайн"
+       }
+      },
+      {
        "en": {
         "name": "Normalize",
-        "text": "curves of different size are seen together",
+        "text": "Curves of different size are seen together.",
         "where": "button in Graph"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s10",
-     "en": "Animation: motion capture",
-     "ru": "Анимация: захват движения",
-     "items": [
-      {
-       "ru": {
-        "name": "Body → bones",
-        "text": "части тела подбираются к костям по именам",
-        "where": "окно захвата"
        },
+       "ru": {
+        "name": "Normalize",
+        "text": "Кривые разного размаха видны вместе.",
+        "where": "кнопка в Graph"
+       }
+      },
+      {
        "en": {
-        "name": "Body → bones",
-        "text": "body parts are matched to bones by name",
+        "name": "World",
+        "text": "See where a bone really is, with its parents and constraints counted in.",
+        "where": "button in Graph"
+       },
+       "ru": {
+        "name": "World",
+        "text": "Видно, где кость на самом деле, с учётом родителей и констрейнов.",
+        "where": "кнопка в Graph"
+       }
+      },
+      {
+       "en": {
+        "name": "Motion capture",
+        "text": "Body parts are matched to bones by themselves; there are mirror, feet on the floor, legs on IK, exaggeration and smoothing.",
         "where": "capture window"
+       },
+       "ru": {
+        "name": "Захват движения",
+        "text": "Части тела сами подбираются к костям, есть зеркало, стопы на полу, ноги на IK, утрирование и сглаживание.",
+        "where": "окно захвата"
        }
       },
       {
@@ -963,18 +839,6 @@
       },
       {
        "ru": {
-        "name": "Keep feet on floor, Legs под IK",
-        "text": "стопы на полу, ключи на цель IK",
-        "where": "настройки захвата"
-       },
-       "en": {
-        "name": "Keep feet on floor, Legs to IK",
-        "text": "feet stay on the floor, keys go to the IK target",
-        "where": "capture settings"
-       }
-      },
-      {
-       "ru": {
         "name": "Exaggerate, Smooth, Detail",
         "text": "утрирование, сглаживание, число ключей",
         "where": "настройки захвата"
@@ -983,6 +847,257 @@
         "name": "Exaggerate, Smooth, Detail",
         "text": "exaggeration, smoothing, number of keys",
         "where": "capture settings"
+       }
+      }
+     ]
+    },
+    {
+     "id": "viewport",
+     "en": "Viewport",
+     "ru": "Viewport",
+     "items": [
+      {
+       "en": {
+        "name": "Rulers and guides",
+        "text": "Guides are pulled from the rulers and saved in the file.",
+        "where": "rulers"
+       },
+       "ru": {
+        "name": "Линейки и направляющие",
+        "text": "Вытягиваются из линеек и сохраняются в файле.",
+        "where": "линейки"
+       }
+      },
+      {
+       "en": {
+        "name": "Double click on empty space",
+        "text": "Switches Setup and Animate.",
+        "where": "Viewport"
+       },
+       "ru": {
+        "name": "Двойной клик по пустому месту",
+        "text": "Переключает Setup и Animate.",
+        "where": "Viewport"
+       }
+      },
+      {
+       "en": {
+        "name": "Middle click",
+        "text": "Hides and shows the side panels.",
+        "where": "Viewport"
+       },
+       "ru": {
+        "name": "Средний клик",
+        "text": "Прячет и показывает боковые панели.",
+        "where": "Viewport"
+       }
+      },
+      {
+       "en": {
+        "name": "Alt+click",
+        "text": "Selects bones only.",
+        "where": "Viewport"
+       },
+       "ru": {
+        "name": "Alt+клик",
+        "text": "Выделяет только кости.",
+        "where": "Viewport"
+       }
+      },
+      {
+       "en": {
+        "name": "Skin bar",
+        "text": "Switch the skin right in the viewport.",
+        "where": "lower left corner"
+       },
+       "ru": {
+        "name": "Строка скинов",
+        "text": "Скин переключается прямо во вьюпорте.",
+        "where": "левый нижний угол"
+       }
+      }
+     ]
+    },
+    {
+     "id": "bones",
+     "en": "Bones and tree",
+     "ru": "Кости и дерево",
+     "items": [
+      {
+       "en": {
+        "name": "Visibility by dragging",
+        "text": "Drag across the eyes in the tree and switch several rows at once.",
+        "where": "tree"
+       },
+       "ru": {
+        "name": "Видимость протяжкой",
+        "text": "Проведите по глазкам в дереве и переключите сразу несколько строк.",
+        "where": "дерево"
+       }
+      },
+      {
+       "en": {
+        "name": "Slot order arrows",
+        "text": "See where a slot came from on the selected key.",
+        "where": "tree, Slots mode"
+       },
+       "ru": {
+        "name": "Стрелки порядка слотов",
+        "text": "Видно, откуда переехал слот на выбранном ключе.",
+        "where": "дерево, режим Slots"
+       }
+      },
+      {
+       "en": {
+        "name": "Transform skeleton",
+        "text": "Move, rotate and scale the whole skeleton at once.",
+        "where": "skeleton Properties"
+       },
+       "ru": {
+        "name": "Transform skeleton",
+        "text": "Сдвиг, поворот и масштаб всего скелета сразу.",
+        "where": "Properties скелета"
+       }
+      },
+      {
+       "en": {
+        "name": "Import onto a bone",
+        "text": "Bones from another file land right on the selected bone.",
+        "where": "Import skeleton…"
+       },
+       "ru": {
+        "name": "Импорт на кость",
+        "text": "Кости из другого файла садятся прямо на выбранную кость.",
+        "where": "Import skeleton…"
+       }
+      },
+      {
+       "en": {
+        "name": "Import a skeleton with animations",
+        "text": "Another skeleton comes in together with its animations.",
+        "where": "Import skeleton…"
+       },
+       "ru": {
+        "name": "Импорт скелета с анимациями",
+        "text": "Другой скелет приходит вместе со своими анимациями.",
+        "where": "Import skeleton…"
+       }
+      },
+      {
+       "en": {
+        "name": "Shape: Arm",
+        "text": "A zero-length bone gets the length and shape of an arm.",
+        "where": "bone Properties"
+       },
+       "ru": {
+        "name": "Shape: Arm",
+        "text": "Кость нулевой длины получает длину и форму руки.",
+        "where": "Properties кости"
+       }
+      }
+     ]
+    },
+    {
+     "id": "meshes",
+     "en": "Meshes and pictures",
+     "ru": "Меши и картинки",
+     "items": [
+      {
+       "en": {
+        "name": "Split edges",
+        "text": "Adds a vertex in the middle of every edge.",
+        "where": "Edit Mesh > Generate"
+       },
+       "ru": {
+        "name": "Split edges",
+        "text": "Добавляет вершину в середину каждого ребра.",
+        "where": "Edit Mesh > Generate"
+       }
+      },
+      {
+       "en": {
+        "name": "Vertex grid",
+        "text": "A mesh with a set grid spacing.",
+        "where": "Edit Mesh"
+       },
+       "ru": {
+        "name": "Сетка вершин",
+        "text": "Меш с заданным шагом сетки.",
+        "where": "Edit Mesh"
+       }
+      },
+      {
+       "en": {
+        "name": "Clean up images",
+        "text": "Removes invisible attachments and unused files.",
+        "where": "skeleton Properties"
+       },
+       "ru": {
+        "name": "Clean up images",
+        "text": "Убирает невидимые аттачменты и лишние файлы.",
+        "where": "Properties скелета"
+       }
+      }
+     ]
+    },
+    {
+     "id": "files",
+     "en": "Files",
+     "ru": "Файлы",
+     "items": [
+      {
+       "en": {
+        "name": "Own .rbs project",
+        "text": "Keeps formulas, markers and guides.",
+        "where": "Save"
+       },
+       "ru": {
+        "name": "Свой проект .rbs",
+        "text": "Хранит формулы, маркеры и направляющие.",
+        "where": "Save"
+       }
+      },
+      {
+       "en": {
+        "name": "Package",
+        "text": "The whole project with its pictures in one file.",
+        "where": "≡ menu"
+       },
+       "ru": {
+        "name": "Package",
+        "text": "Весь проект с картинками в одном файле.",
+        "where": "меню ≡"
+       }
+      },
+      {
+       "en": {
+        "name": ".rbs next to .spine",
+        "text": "Keeps what does not fit into .spine.",
+        "where": "Save as .spine…"
+       },
+       "ru": {
+        "name": ".rbs рядом с .spine",
+        "text": "Сохраняет то, что не помещается в .spine.",
+        "where": "Save as .spine…"
+       }
+      }
+     ]
+    },
+    {
+     "id": "interface",
+     "en": "Interface",
+     "ru": "Интерфейс",
+     "items": [
+      {
+       "en": {
+        "name": "Help for every panel",
+        "text": "In Russian and English, by the ? button or F1.",
+        "where": "?, F1"
+       },
+       "ru": {
+        "name": "Справка по каждой панели",
+        "text": "На русском и английском, по кнопке ? или F1.",
+        "where": "?, F1"
        }
       }
      ]
@@ -998,49 +1113,6 @@
        },
        "en": {
         "text": "Nothing of its own found compared with the guide (creation, mixes, Match, path weights work as in Spine)."
-       }
-      }
-     ]
-    },
-    {
-     "id": "s14",
-     "en": "Import, export and files",
-     "ru": "Импорт, экспорт и файлы",
-     "items": [
-      {
-       "ru": {
-        "name": "Свой проект `.rbs`",
-        "text": "хранит функции, маркеры, направляющие",
-        "where": "Save"
-       },
-       "en": {
-        "name": "Own project `.rbs`",
-        "text": "keeps functions, markers, guides",
-        "where": "Save"
-       }
-      },
-      {
-       "ru": {
-        "name": "Package…",
-        "text": "проект с картинками одним файлом",
-        "where": "меню ≡"
-       },
-       "en": {
-        "name": "Package…",
-        "text": "the project and its pictures in one file",
-        "where": "≡ menu"
-       }
-      },
-      {
-       "ru": {
-        "name": "`.rbs` рядом с `.spine`",
-        "text": "сохраняет то, чего `.spine` не вмещает",
-        "where": "Save as .spine…"
-       },
-       "en": {
-        "name": "`.rbs` next to `.spine`",
-        "text": "keeps what `.spine` cannot hold",
-        "where": "Save as .spine…"
        }
       }
      ]

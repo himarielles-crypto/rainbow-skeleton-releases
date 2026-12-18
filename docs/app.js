@@ -4,10 +4,9 @@ const SUPPORT = { boosty: '', patreon: '', itch: '' };
 // The promo video: a file beside the page (video: 'video/promo.mp4') OR a YouTube video id; both empty: "Video soon"
 const VIDEO = { file: '', youtube: 'yi_4dxvpqBU' };
 // Pictures of the feature cards, e.g. rig: 'img/rig.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
-// The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
-const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
-// "Handy in everyday work" under the cards: the keys of its lines in TEXT
-const SMALL = ['smallBranch', 'smallClip', 'smallImport', 'smallBars', 'smallMorph', 'smallAlpha', 'smallSoft', 'smallColour', 'smallKey', 'smallCurves', 'smallWorld', 'smallOnion', 'smallUntangle', 'smallGuides'];
+// The order is the order on the page (agreed with the user, 2026-12-18); the texts are the same in build.js
+const PICTURES = { functions: '', trails: '', plugins: '', export: '', images: '', transfer: '', rig: '', aianim: '', smooth: '' };
+// "Handy in work" under the cards: the lines [name, text] are `small` in TEXT
 
 // ═══════ Texts ═══════
 const TEXT = {
@@ -20,29 +19,31 @@ const TEXT = {
     step2: 'Edit', step2Text: 'Bones, meshes, animations',
     step3: 'Export', step3Text: 'Spine JSON for your game',
     allFeatures: 'Full feature list →', featTitle: 'What it does',newsTitle: 'What’s new', supportTitle: 'Support the project', soon: 'Soon', licence: 'Licence', mb: 'MB',
-    plugins: ['Your own plugins, written by AI', 'Describe a task and a chatbot writes a plugin with its own settings panel. For example, a particle plugin.'],
-    functions: ['Parametric animation', 'Copy the skeleton data into a chatbot and paste back its system of formulas for a simple motion, or write the formulas yourself: sway, shake, follow another bone with a delay. Tune the motion with sliders and bake it into optimized keys.'],
-    aianim: ['Animation from words or video', 'Describe an animation to a chatbot and its answer becomes keys, or use motion capture for a rough draft.'],
-    transfer: ['Move motion around', 'Animation presets: save the motion of one bone chain and put it onto another.'],
-    smooth: ['Smooth and improve an animation', 'Smooth evens out the motion and optimizes the keys, Tune makes a swing wider and a hit snappier.'],
-    rig: ['Quick rig adjustment', 'Set the rotation, the length of a bone and the position of a knee in one drag.'],
-    images: ['Pictures right in the editor', 'Paint and fix pictures without leaving the editor.'],
-    export: ['Show your animation anywhere', 'One .html file with all animations that plays on any device: send it to a client or the team.'],
-    smallTitle: 'Handy in everyday work',
-    smallBars: 'The timeline shows how transform keys change, attachment switches and colour.',
-    smallKey: 'Put and remove keys with a double click.',
-    smallMorph: 'The timeline and the graph switch with a smooth transition.',
-    smallAlpha: 'Change the alpha by swiping the mouse across the colour swatch — the key is set for you.',
-    smallSoft: 'Soft selection with Alt.',
-    smallColour: 'Change the colour of several keys at once.',
-    smallCurves: 'Ready-made and your own curves right in the right-click menu of a key.',
-    smallWorld: 'Graph shows the world coordinates of a bone.',
-    smallOnion: 'Static onion skin for a chosen stretch of the animation.',
-    smallBranch: 'Copy a whole bone branch together with its constraints.',
-    smallClip: 'Auto clipping with holes.',
-    smallUntangle: 'Untangle a mesh.',
-    smallImport: 'Import skeletons together with their animations.',
-    smallGuides: 'Rulers and guides.'
+    functions: ['Animation with formulas', 'Sway, shake, a bouncing ball, following another bone. Describe the motion to a chatbot and it sends back formulas. Adjust the sliders, then bake it into ordinary keys.'],
+    trails: ['Bone trajectories', 'The path of every bone is seen right on the skeleton, for several bones at once. You can see where the motion jerks.'],
+    plugins: ['Your own plugins', 'Tell a chatbot what you need and it writes a plugin with a settings panel. Particles are already built in.'],
+    export: ['Animation in one .html file', 'Opens in any browser. Draw and write notes right on the frame and send it to a client or your team.'],
+    images: ['Pictures right in the editor', 'Paint and fix them without leaving the program.'],
+    transfer: ['Motion transfer', 'Save the motion of one bone chain and put it onto another.'],
+    rig: ['Quick rig adjustment', 'Rotation, bone length and the knee are set in one mouse drag.'],
+    aianim: ['Animation from video or words', 'Film a person, and the skeleton repeats the motion. Or describe an animation to a chatbot and it sends back keys.'],
+    smooth: ['Smoothing and polish', 'Smooth removes jitter and extra keys. Tune makes a swing wider and a hit snappier.'],
+    smallTitle: 'Handy in work',
+    small: [
+      ['Key by double click', 'Double click a row to put a key, double click a key to remove it.'],
+      ['Curves by pictures', 'Pick the interpolation by its picture right in the key’s menu. Your own curves are saved for all projects.'],
+      ['Auto clipping', 'The mask is made from the picture by itself, holes included.'],
+      ['Copy a bone branch', 'The whole branch is copied together with its constraints.'],
+      ['Freeze frame in Preview', 'Stop on any frame and edit the skeleton: the result is seen at once.'],
+      ['Relative', 'Move a bone, and all its keys in the animation move with it.'],
+      ['First = last', 'Edit the start of a loop, and the end changes by itself.'],
+      ['Timeline bars', 'See where keys change the value, where pictures and colour switch.'],
+      ['Alpha by swipe', 'Swipe the mouse across the colour swatch, and the key is set by itself.'],
+      ['Soft selection', 'Hold Alt and drag vertices: the neighbouring vertices follow.'],
+      ['Mesh past the picture edge', 'A mesh can reach past the edge of the picture, the margins are added by themselves.'],
+      ['Weight transfer', 'Weights move to any other bone, even one not bound yet.'],
+      ['Untangle', 'Untangles a twisted mesh with one button.']
+    ]
   },
   ru: {
     tagline: 'Бесплатный редактор для Spine 4.1 и 3.8 JSON', download: 'Скачать для Windows', videoSoon: 'Скоро видео',
@@ -53,29 +54,31 @@ const TEXT = {
     step2: 'Редактировать', step2Text: 'Кости, меши, анимации',
     step3: 'Экспортировать', step3Text: 'Spine JSON для вашей игры',
     allFeatures: 'Полный список возможностей →', featTitle: 'Что умеет',newsTitle: 'Что нового', supportTitle: 'Поддержать проект', soon: 'Скоро', licence: 'Лицензия', mb: 'МБ',
-    plugins: ['Свои плагины от нейросети', 'Опишите задачу — чат-бот напишет плагин со своей панелью настроек. Например, плагин частиц.'],
-    functions: ['Параметрическая анимация', 'Скопируйте данные скелета в чат-бот и вставьте от него систему формул для простого движения, либо напишите формулы сами: качание, тряска, следование за другой костью с задержкой. Движение настраивается ползунками и запекается в оптимизированные ключи.'],
-    aianim: ['Анимация по описанию или из видео', 'Опишите анимацию чат-боту, и ответ станет ключами, или сделайте motion capture для наброска анимации.'],
-    transfer: ['Перенос движения', 'Анимационные пресеты: движение одной цепочки костей можно сохранить и перенести на другую.'],
-    smooth: ['Сглаживание и улучшение анимации', 'Smooth сглаживает движение и оптимизирует ключи, Tune делает замах шире, а удар резче.'],
-    rig: ['Быстрая адаптация рига', 'Поворот, длина кости и положение колена задаются одним движением.'],
-    images: ['Картинки прямо в редакторе', 'Картинки рисуются и правятся, не выходя из редактора.'],
-    export: ['Покажите анимацию где угодно', 'Один файл .html на все анимации, который играет на любом устройстве: отправьте заказчику или команде.'],
+    functions: ['Анимация формулами', 'Качание, тряска, мяч, движение вслед за другой костью. Опишите движение чат-боту, и он пришлёт формулы. Крутите ползунки, а в конце запекайте в обычные ключи.'],
+    trails: ['Траектории костей', 'Путь каждой кости виден прямо на скелете, сразу для нескольких костей. Видно, где движение дёргается.'],
+    plugins: ['Свои плагины', 'Опишите чат-боту, что нужно, и он напишет плагин с панелью настроек. Частицы уже встроены.'],
+    export: ['Анимация в одном файле .html', 'Открывается в любом браузере. Рисуйте и пишите правки прямо на кадре и отправляйте заказчику или команде.'],
+    images: ['Картинки прямо в редакторе', 'Рисуйте и правьте, не выходя из программы.'],
+    transfer: ['Перенос движения', 'Сохраните движение одной цепочки костей и наденьте его на другую.'],
+    rig: ['Быстрая подгонка рига', 'Поворот, длина кости и колено ставятся одним движением мыши.'],
+    aianim: ['Анимация из видео и по словам', 'Снимите человека на видео, и скелет повторит движение. Или опишите анимацию чат-боту, и он пришлёт ключи.'],
+    smooth: ['Сглаживание и доводка', 'Smooth убирает дрожь и лишние ключи. Tune делает замах шире, а удар резче.'],
     smallTitle: 'Удобно в работе',
-    smallBars: 'На таймлайне видны изменения ключей трансформации, переключения аттачментов и цвета.',
-    smallKey: 'Ключи ставятся и убираются двойным кликом.',
-    smallMorph: 'Таймлайн и график переключаются плавным переходом.',
-    smallAlpha: 'Прозрачность меняется свайпом мыши по семплу цвета — ключ ставится сам.',
-    smallSoft: 'Мягкое выделение с Alt.',
-    smallColour: 'Цвет нескольких ключей меняется сразу.',
-    smallCurves: 'Готовые и свои кривые прямо в меню по правому клику на ключе.',
-    smallWorld: 'Graph показывает мировые координаты кости.',
-    smallOnion: 'Статичный Onion skin для выбранного фрагмента анимации.',
-    smallBranch: 'Ветвь костей копируется целиком вместе с констрейнтами.',
-    smallClip: 'Автоклиппинг с отверстиями.',
-    smallUntangle: 'Распутывание меша.',
-    smallImport: 'Импорт скелетов вместе с анимациями.',
-    smallGuides: 'Линейки и направляющие.'
+    small: [
+      ['Ключ двойным кликом', 'Двойной клик по строке ставит ключ, двойной клик по ключу убирает его.'],
+      ['Кривые по картинкам', 'Нужную интерполяцию выбираете по картинкам прямо в меню ключа. Свои кривые сохраняются для всех проектов.'],
+      ['Автоклиппинг', 'Маска строится по картинке сама, вместе с дырками.'],
+      ['Копия ветви костей', 'Вся ветвь копируется вместе с констрейнами.'],
+      ['Стоп-кадр в Preview', 'Остановитесь на любом кадре и правьте скелет: результат виден сразу.'],
+      ['Relative', 'Сдвиньте кость, и все её ключи в анимации сдвинутся вместе с ней.'],
+      ['First = last', 'Правите начало цикла, и конец меняется сам.'],
+      ['Полосы на таймлайне', 'Видно, где ключи меняют значение, где переключаются картинки и цвет.'],
+      ['Прозрачность свайпом', 'Проведите мышью по образцу цвета, и ключ поставится сам.'],
+      ['Мягкое выделение', 'Зажмите Alt и тяните вершины: соседние вершины пойдут следом.'],
+      ['Меш за краем картинки', 'Меш можно вывести за край картинки, поля добавятся сами.'],
+      ['Перенос весов', 'Веса переходят на любую другую кость, даже на ещё не привязанную.'],
+      ['Untangle', 'Распутывает перекрученный меш одной кнопкой.']
+    ]
   }
 };
 
@@ -135,14 +138,18 @@ function renderCards() {
       const img = el('img', 'card-pic');
       img.src = PICTURES[name]; img.alt = TEXT[lang][name][0]; img.loading = 'lazy';
       card.append(img);
-    } else card.insertAdjacentHTML('beforeend', `<svg class="card-pic" viewBox="0 0 320 180" aria-hidden="true">${DRAWINGS[name]}</svg>`);
+    } else card.insertAdjacentHTML('beforeend', `<svg class="card-pic" viewBox="0 0 320 180" aria-hidden="true">${DRAWINGS[name] || ''}</svg>`);
     card.append(el('h3', '', TEXT[lang][name][0]), el('p', '', TEXT[lang][name][1]));
     return card;
   }));
 }
 
 function renderSmall() {
-  $('#small').replaceChildren(...SMALL.map((key) => el('li', '', TEXT[lang][key])));
+  $('#small').replaceChildren(...TEXT[lang].small.map(([name, text]) => {
+    const li = el('li');
+    li.append(el('b', '', name + '.'), ' ' + text);
+    return li;
+  }));
 }
 
 function renderVersion() {
