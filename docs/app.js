@@ -2,7 +2,7 @@
 // Support links: an empty one is not shown; all empty: the section says "Soon"
 const SUPPORT = { boosty: '', patreon: '', itch: '' };
 // The promo video: a file beside the page (video: 'video/promo.mp4') OR a YouTube video id; both empty: "Video soon"
-const VIDEO = { file: '', youtube: 'Pm8oDe3WjzY' };
+const VIDEO = { file: '', youtube: 'yi_4dxvpqBU' };
 // Pictures of the feature cards, e.g. rig: 'img/rig.webp' (16:9). Empty: the drawn placeholder. No game art, no Spine example art.
 // The order is the order on the page: by what users ask for most (agreed with the user, 2026-12-08)
 const PICTURES = { plugins: '', functions: '', aianim: '', transfer: '', smooth: '', rig: '', images: '', export: '' };
