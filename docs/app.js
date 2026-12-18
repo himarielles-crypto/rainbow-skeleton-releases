@@ -90,7 +90,25 @@ const dot = (x, y, r, color, op = 1) => `<circle cx="${x}" cy="${y}" r="${r}" fi
 const MESH_P = [[60, 40], [150, 25], [250, 45], [280, 120], [200, 160], [90, 150], [40, 100], [150, 90], [210, 95], [110, 100]];
 const MESH_T = [[0, 1, 9], [1, 7, 9], [1, 2, 7], [2, 8, 7], [2, 3, 8], [3, 4, 8], [4, 7, 8], [4, 5, 9], [4, 9, 7], [5, 6, 9], [6, 0, 9]];
 const pointer = (x, y) => `<path d="M${x} ${y}v26l7-6 5 11 6-3-5-10h9z" fill="#fff" stroke="#23262b" stroke-width="1.5"/>`;
+// two bones: the tip draws a figure of eight, the joint its own path; dots at equal times
+const trails = () => {
+  const X = 54, Y = 152, L1 = 100, L2 = 150, DEG = 180 / Math.PI;
+  const pose = (t) => {
+    const tx = 228 + 56 * Math.sin(t), ty = 88 + 50 * Math.sin(2 * t), d = Math.hypot(tx - X, ty - Y);
+    const a = Math.atan2(ty - Y, tx - X) - Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d));
+    const jx = X + L1 * Math.cos(a), jy = Y + L1 * Math.sin(a);
+    return { a: a * DEG, jx, jy, b: Math.atan2(ty - jy, tx - jx) * DEG, tx, ty };
+  };
+  const steps = Array.from({ length: 73 }, (_, i) => pose(i / 36 * Math.PI)), now = pose(1.05);
+  const path = (x, y) => 'M' + steps.map((p) => p[x].toFixed(1) + ' ' + p[y].toFixed(1)).join('L');
+  const dots = (x, y, r, color) => steps.filter((_, i) => i % 3 === 0 && i < 72).map((p) => dot(p[x].toFixed(1), p[y].toFixed(1), r, color)).join('');
+  return curve(path('jx', 'jy'), '#8b5cff', 2.5, 'opacity=".8"') + dots('jx', 'jy', 2.5, '#8b5cff') +
+    curve(path('tx', 'ty'), '#ff6524', 4, 'stroke-linejoin="round"') + dots('tx', 'ty', 4, '#ff6524') +
+    bone(X, Y, L1, now.a.toFixed(1), '#9aa3ad') + bone(now.jx.toFixed(1), now.jy.toFixed(1), L2, now.b.toFixed(1), '#c8ccd2') +
+    dot(now.tx.toFixed(1), now.ty.toFixed(1), 7, '#36d6e7');
+};
 const DRAWINGS = {
+  trails: trails(),
   transfer: bone(48, 140, 48, -70, '#9aa3ad') + bone(64, 95, 44, -20, '#9aa3ad') + bone(105, 80, 36, 20, '#9aa3ad') +
     curve('M140 92H182M172 82L182 92L172 102', '#ff6524') +
     bone(210, 140, 48, -70, '#ff6524') + bone(226, 95, 44, -20, '#ff2e88') + bone(267, 80, 36, 20, '#8b5cff'),
@@ -138,7 +156,7 @@ function renderCards() {
       const img = el('img', 'card-pic');
       img.src = PICTURES[name]; img.alt = TEXT[lang][name][0]; img.loading = 'lazy';
       card.append(img);
-    } else card.insertAdjacentHTML('beforeend', `<svg class="card-pic" viewBox="0 0 320 180" aria-hidden="true">${DRAWINGS[name] || ''}</svg>`);
+    } else card.insertAdjacentHTML('beforeend', `<svg class="card-pic" viewBox="0 0 320 180" aria-hidden="true">${DRAWINGS[name]}</svg>`);
     card.append(el('h3', '', TEXT[lang][name][0]), el('p', '', TEXT[lang][name][1]));
     return card;
   }));

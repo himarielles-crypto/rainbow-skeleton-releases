@@ -18,102 +18,6 @@
        "ru": {
         "text": "Качание, тряска, мяч, движение вслед за другой костью. Опишите движение чат-боту, и он пришлёт формулы. Крутите ползунки, а в конце запекайте в обычные ключи."
        }
-      },
-      {
-       "ru": {
-        "name": "Functions",
-        "text": "формула от времени вместо ключей: rotate, translate, scale, shear, alpha",
-        "where": "Motion > Functions"
-       },
-       "en": {
-        "name": "Functions",
-        "text": "a formula over time instead of keys: rotate, translate, scale, shear, alpha",
-        "where": "Motion > Functions"
-       }
-      },
-      {
-       "ru": {
-        "name": "Следование за другой костью",
-        "text": "формула повторяет другую кость с задержкой",
-        "where": "`rot(parent, t-0.2)`"
-       },
-       "en": {
-        "name": "Following another bone",
-        "text": "a formula follows another bone with a delay",
-        "where": "`rot(parent, t-0.2)`"
-       }
-      },
-      {
-       "ru": {
-        "name": "Ползунки из формулы",
-        "text": "настройки формулы крутятся ползунками",
-        "where": "Functions"
-       },
-       "en": {
-        "name": "Sliders from the formula",
-        "text": "formula settings are tuned with sliders",
-        "where": "Functions"
-       }
-      },
-      {
-       "ru": {
-        "name": "Loop и New seed",
-        "text": "зацикленное движение и случайные варианты",
-        "where": "карточка функции"
-       },
-       "en": {
-        "name": "Loop and New seed",
-        "text": "looped motion and random variants",
-        "where": "function card"
-       }
-      },
-      {
-       "ru": {
-        "name": "Готовые и свои формулы",
-        "text": "готовые формулы и свои сохранённые",
-        "where": "Presets / My presets"
-       },
-       "en": {
-        "name": "Ready and own formulas",
-        "text": "ready-made formulas and your own saved ones",
-        "where": "Presets / My presets"
-       }
-      },
-      {
-       "ru": {
-        "name": "Bake…",
-        "text": "превращает формулы в обычные ключи",
-        "where": "Functions"
-       },
-       "en": {
-        "name": "Bake…",
-        "text": "turns formulas into ordinary keys",
-        "where": "Functions"
-       }
-      },
-      {
-       "ru": {
-        "name": "Авто-запекание при экспорте",
-        "text": "в проекте остаются формулы",
-        "where": "Export"
-       },
-       "en": {
-        "name": "Auto-bake on export",
-        "text": "the formulas stay in the project",
-        "where": "Export"
-       }
-      },
-      {
-       "ru": {
-        "name": "AI prompt + Paste",
-        "text": "описание рига в чат-бот, ответ становится формулами",
-        "where": "Functions"
-       },
-       "en": {
-        "name": "AI prompt + Paste",
-        "text": "a description of the rig goes to a chatbot, the answer becomes formulas",
-        "where": "Functions"
-       }
       }
      ]
     },
@@ -128,18 +32,6 @@
        },
        "ru": {
         "text": "Путь каждой кости виден прямо на скелете, сразу для нескольких костей. Видно, где движение дёргается."
-       }
-      },
-      {
-       "ru": {
-        "name": "Trail кости",
-        "text": "путь конца кости за всю анимацию, точка в текущем кадре; сразу для нескольких костей (в гайде Spine такого нет, только Ghosting)",
-        "where": "Properties кости, Animate"
-       },
-       "en": {
-        "name": "Bone Trail",
-        "text": "path of the bone tip over the whole animation, a dot at the current frame; several bones at once (the Spine guide has nothing like it, only Ghosting)",
-        "where": "bone Properties, Animate"
        }
       }
      ]
@@ -156,42 +48,6 @@
        "ru": {
         "text": "Опишите чат-боту, что нужно, и он напишет плагин с панелью настроек. Частицы уже встроены."
        }
-      },
-      {
-       "ru": {
-        "name": "Плагины от нейронки",
-        "text": "опишите задачу, и чат-бот напишет плагин (в гайде Spine плагины и скрипты есть только для графических редакторов, внутри Spine их нет)",
-        "where": "панель Plugins"
-       },
-       "en": {
-        "name": "AI-written plugins",
-        "text": "describe a task and a chatbot writes the plugin (the Spine guide has plugins and scripts for graphics editors only, none inside Spine)",
-        "where": "Plugins panel"
-       }
-      },
-      {
-       "ru": {
-        "name": "Панель плагина",
-        "text": "у плагина свои настройки, результат виден сразу",
-        "where": "панель Plugins"
-       },
-       "en": {
-        "name": "Plugin panel",
-        "text": "a plugin has its own settings, the result is seen at once",
-        "where": "Plugins panel"
-       }
-      },
-      {
-       "ru": {
-        "name": "Particles",
-        "text": "встроенные частицы: кости с ключами, играют в любом рантайме Spine (в гайде Spine частицы — только в игре, через события и точки)",
-        "where": "панель Plugins"
-       },
-       "en": {
-        "name": "Particles",
-        "text": "particles built in, as bones with keys that play in any Spine runtime (in the Spine guide particles are made in the game only, through events and points)",
-        "where": "Plugins panel"
-       }
       }
      ]
     },
@@ -206,18 +62,6 @@
        },
        "ru": {
         "text": "Открывается в любом браузере. Рисуйте и пишите правки прямо на кадре и отправляйте заказчику или команде."
-       }
-      },
-      {
-       "ru": {
-        "name": "Export > Web page",
-        "text": "один .html, играет анимации в любом браузере; заметки на кадре (рисунок и текст) сохраняются в самой странице",
-        "where": "Export"
-       },
-       "en": {
-        "name": "Export > Web page",
-        "text": "a single .html that plays the animations in any browser; notes on a frame (drawing and text) are kept in the page itself",
-        "where": "Export"
        }
       }
      ]
@@ -234,42 +78,6 @@
        "ru": {
         "text": "Рисуйте и правьте, не выходя из программы."
        }
-      },
-      {
-       "ru": {
-        "name": "Image editor",
-        "text": "кисть, ластик, пипетка, размер холста",
-        "where": "Quick edit…, Images"
-       },
-       "en": {
-        "name": "Image editor",
-        "text": "brush, eraser, eyedropper, canvas size",
-        "where": "Quick edit…, Images"
-       }
-      },
-      {
-       "ru": {
-        "name": "Новая картинка",
-        "text": "пустой растр сразу на кость или слот",
-        "where": "New image…"
-       },
-       "en": {
-        "name": "New image",
-        "text": "an empty raster straight onto a bone or slot",
-        "where": "New image…"
-       }
-      },
-      {
-       "ru": {
-        "name": "Edit… во внешней программе",
-        "text": "каждое сохранение обновляет скелет",
-        "where": "Properties, Images"
-       },
-       "en": {
-        "name": "Edit… in an external program",
-        "text": "every save updates the skeleton",
-        "where": "Properties, Images"
-       }
       }
      ]
     },
@@ -284,30 +92,6 @@
        },
        "ru": {
         "text": "Сохраните движение одной цепочки костей и наденьте его на другую."
-       }
-      },
-      {
-       "ru": {
-        "name": "Animation presets",
-        "text": "ключи цепочки костей переносятся на другую цепочку",
-        "where": "Motion > Presets"
-       },
-       "en": {
-        "name": "Animation presets",
-        "text": "the keys of a bone chain are transferred to another chain",
-        "where": "Motion > Presets"
-       }
-      },
-      {
-       "ru": {
-        "name": "Fit length",
-        "text": "растягивает пресет на нужную длину",
-        "where": "Presets"
-       },
-       "en": {
-        "name": "Fit length",
-        "text": "stretches a preset to the length you need",
-        "where": "Presets"
        }
       }
      ]
@@ -324,42 +108,6 @@
        "ru": {
         "text": "Поворот, длина кости и колено ставятся одним движением мыши."
        }
-      },
-      {
-       "ru": {
-        "name": "Alt+drag кости",
-        "text": "конец идёт за мышью: поворот и длина сразу",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Alt+drag a bone",
-        "text": "the tip follows the mouse: rotation and length at once",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Колено",
-        "text": "Alt+drag двух костей цепочки, концы на месте",
-        "where": "Viewport"
-       },
-       "en": {
-        "name": "Knee",
-        "text": "Alt+drag two bones of a chain, the ends stay in place",
-        "where": "Viewport"
-       }
-      },
-      {
-       "ru": {
-        "name": "Fix зазора в колене",
-        "text": "сводит несостыкованные бедро и голень",
-        "where": "кнопка в сообщении"
-       },
-       "en": {
-        "name": "Fix knee gap",
-        "text": "joins a thigh and a shin that do not meet",
-        "where": "button in the message"
-       }
       }
      ]
     },
@@ -375,30 +123,6 @@
        "ru": {
         "text": "Снимите человека на видео, и скелет повторит движение. Или опишите анимацию чат-боту, и он пришлёт ключи."
        }
-      },
-      {
-       "ru": {
-        "name": "Copy task + Paste answer",
-        "text": "чат-бот делает ключи по описанию словами",
-        "where": "Motion > AI"
-       },
-       "en": {
-        "name": "Copy task + Paste answer",
-        "text": "a chatbot makes keys from a description in words",
-        "where": "Motion > AI"
-       }
-      },
-      {
-       "ru": {
-        "name": "Motion capture",
-        "text": "новая анимация из видео с человеком",
-        "where": "+ у списка анимаций"
-       },
-       "en": {
-        "name": "Motion capture",
-        "text": "a new animation from a video of a person",
-        "where": "+ at the animation list"
-       }
       }
      ]
     },
@@ -413,90 +137,6 @@
        },
        "ru": {
         "text": "Smooth убирает дрожь и лишние ключи. Tune делает замах шире, а удар резче."
-       }
-      },
-      {
-       "ru": {
-        "name": "Smooth…",
-        "text": "сглаживает движение и оптимизирует ключи",
-        "where": "Graph"
-       },
-       "en": {
-        "name": "Smooth…",
-        "text": "smooths the motion and optimizes the keys",
-        "where": "Graph"
-       }
-      },
-      {
-       "ru": {
-        "name": "Tune animation…",
-        "text": "улучшает всю анимацию целиком",
-        "where": "Keys, Graph, меню анимации"
-       },
-       "en": {
-        "name": "Tune animation…",
-        "text": "improves a whole animation",
-        "where": "Keys, Graph, animation menu"
-       }
-      },
-      {
-       "ru": {
-        "name": "Sweep",
-        "text": "шире и круглее путь оружия или руки",
-        "where": "окно Tune"
-       },
-       "en": {
-        "name": "Sweep",
-        "text": "a wider and rounder path of a weapon or hand",
-        "where": "Tune window"
-       }
-      },
-      {
-       "ru": {
-        "name": "Smoothness",
-        "text": "скруглённый путь, меньше щелчков",
-        "where": "окно Tune"
-       },
-       "en": {
-        "name": "Smoothness",
-        "text": "a rounded path, fewer jerks",
-        "where": "Tune window"
-       }
-      },
-      {
-       "ru": {
-        "name": "Ease in",
-        "text": "замах медленнее, удар быстрее",
-        "where": "окно Tune"
-       },
-       "en": {
-        "name": "Ease in",
-        "text": "a slower wind-up, a faster strike",
-        "where": "Tune window"
-       }
-      },
-      {
-       "ru": {
-        "name": "Amplify body",
-        "text": "тело, голова, висящие части двигаются сильнее",
-        "where": "окно Tune"
-       },
-       "en": {
-        "name": "Amplify body",
-        "text": "body, head and hanging parts move more",
-        "where": "Tune window"
-       }
-      },
-      {
-       "ru": {
-        "name": "Measurements, Before / After",
-        "text": "сравнение «до» и «после»",
-        "where": "окно Tune, B"
-       },
-       "en": {
-        "name": "Measurements, Before / After",
-        "text": "compare before and after",
-        "where": "Tune window, B"
        }
       }
      ]
@@ -666,18 +306,6 @@
         "text": "Распутывает перекрученный меш одной кнопкой.",
         "where": "Properties меша, Animate"
        }
-      },
-      {
-       "ru": {
-        "name": "Soft selection жестом",
-        "text": "размер и мягкость мышью (само мягкое выделение в Spine есть)",
-        "where": "Alt+правая кнопка"
-       },
-       "en": {
-        "name": "Soft selection by gesture",
-        "text": "size and softness with the mouse (Spine has soft selection itself)",
-        "where": "Alt+right button"
-       }
       }
      ]
     }
@@ -811,42 +439,6 @@
         "name": "Захват движения",
         "text": "Части тела сами подбираются к костям, есть зеркало, стопы на полу, ноги на IK, утрирование и сглаживание.",
         "where": "окно захвата"
-       }
-      },
-      {
-       "ru": {
-        "name": "Absolute / Relative, Mirror L/R",
-        "text": "режим углов и зеркало",
-        "where": "настройки захвата"
-       },
-       "en": {
-        "name": "Absolute / Relative, Mirror L/R",
-        "text": "angle mode and mirroring",
-        "where": "capture settings"
-       }
-      },
-      {
-       "ru": {
-        "name": "Foreshortening",
-        "text": "ракурс: суставы сближаются",
-        "where": "настройки захвата"
-       },
-       "en": {
-        "name": "Foreshortening",
-        "text": "perspective: joints come closer together",
-        "where": "capture settings"
-       }
-      },
-      {
-       "ru": {
-        "name": "Exaggerate, Smooth, Detail",
-        "text": "утрирование, сглаживание, число ключей",
-        "where": "настройки захвата"
-       },
-       "en": {
-        "name": "Exaggerate, Smooth, Detail",
-        "text": "exaggeration, smoothing, number of keys",
-        "where": "capture settings"
        }
       }
      ]
@@ -1098,21 +690,6 @@
         "name": "Справка по каждой панели",
         "text": "На русском и английском, по кнопке ? или F1.",
         "where": "?, F1"
-       }
-      }
-     ]
-    },
-    {
-     "id": "s12",
-     "en": "Constraints and paths",
-     "ru": "Констрейнты и пути",
-     "items": [
-      {
-       "ru": {
-        "text": "Своего по сравнению с гайдом не найдено (создание, миксы, Match, веса пути — как в Spine)."
-       },
-       "en": {
-        "text": "Nothing of its own found compared with the guide (creation, mixes, Match, path weights work as in Spine)."
        }
       }
      ]
