@@ -1,41 +1,47 @@
 [
   {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "en": [
-      "Several selected slots: colour, Tint black, attachment and other settings go to all",
-      "Tree with slots and no attachments: the viewport selects slots",
-      "Path constraint keeps the bones in place; pasted keys keep their interpolation",
-      "Smooth & clean drops keys that change nothing; copies are named _1, _2"
+      "Smooth & clean and Reduce keys start from your keys: clean animations no longer gain keys.",
+      "Relative moves all keys of a mesh deform and of a slot colour, opacity and dark colour, as for bones.",
+      "A box selects bones, pictures and meshes as soon as it touches them; the frame of picked keys can always be stretched.",
+      "Rainbow Stage: duplicate layers with their keys (Ctrl+D), drag rows to reorder; the layer row shows all its keys, loop joints and held ends."
     ],
     "ru": [
-      "Несколько выбранных слотов: цвет, Tint black, аттачмент и другие настройки ко всем",
-      "Дерево со слотами без аттачментов: во вьюпорте выбираются слоты",
-      "Path constraint оставляет кости на месте; вставленные ключи сохраняют интерполяцию",
-      "Smooth & clean убирает ключи, которые ничего не меняют; копии называются _1, _2"
+      "Smooth & clean и Reduce keys начинают с ваших ключей: чистые анимации больше не обрастают ключами.",
+      "Relative сдвигает все ключи деформации меша и цвета, прозрачности и тёмного цвета слота, как у костей.",
+      "Рамка выделяет кости, картинки и меши, как только их задела; рамку выбранных ключей всегда можно растянуть.",
+      "Rainbow Stage: копии слоёв с ключами (Ctrl+D), порядок перетаскиванием строк; в строке слоя все его ключи, стыки петли и стоп-кадры."
     ]
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-22",
     "en": [
-      "New keys button in the timeline header: the interpolation new keys get",
-      "Stepped between two equal keys becomes Linear when an edit makes them differ",
-      "Bone trails follow a drag and are easier to see on pictures",
-      "Help: Discord link for feedback and bugs"
+      "Rainbow Stage: one + Add button for characters and pictures; Adjust on the timeline; the menu item Open Rainbow Stage has its icon.",
+      "Graph: stepped keys are long dashes, functions short dashes; opacity changes all selected slots.",
+      "Panels: no wide empty margins on the left; rows of buttons wrap.",
+      "Redo is Ctrl+Shift+Z everywhere, the picture editor too."
     ],
     "ru": [
-      "Кнопка New keys в шапке таймлайна: интерполяция новых ключей",
-      "Stepped между равными ключами становится Linear, когда правка делает их разными",
-      "Траектории костей идут за перетаскиванием и лучше видны на картинках",
-      "Справка: ссылка на Discord для отзывов и ошибок"
+      "Rainbow Stage: одна кнопка + Add для персонажей и картинок; Adjust на таймлайне; у пункта меню Open Rainbow Stage есть иконка.",
+      "Graph: ключи Stepped длинным пунктиром, функции коротким; прозрачность меняется у всех выбранных слотов.",
+      "Панели: без широких пустых полей слева; ряды кнопок переносятся.",
+      "Повтор действия везде Ctrl+Shift+Z, в редакторе картинок тоже."
     ]
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-22",
     "en": [
-      "Smooth: the window always opens and says why when there is nothing to smooth"
+      "Save writes an opened JSON back into the same JSON; what JSON cannot hold goes beside it, Rainbow asks first.",
+      "Delete or Backspace on a panel tab no longer closes the panel.",
+      "Export, Image, Reset size, bone Shape and Skin required work in Animate without switching to Setup.",
+      "Rainbow Stage: a mix plays both animations, as in Spine."
     ],
     "ru": [
-      "Smooth: окно открывается всегда и пишет, почему нечего сглаживать"
+      "Save записывает открытый JSON обратно в тот же JSON; что в JSON не помещается, Rainbow сначала спросит.",
+      "Delete и Backspace на вкладке панели больше не закрывают панель.",
+      "Export, Image, Reset size, Shape кости и Skin required работают в Animate без перехода в Setup.",
+      "Rainbow Stage: в миксе играют обе анимации, как в Spine."
     ]
   }
 ]
