@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-28",
+    "en": [
+      "Export > Media: MOV video with transparency; Save frame saves the current frame as a transparent PNG.",
+      "Copied slot colour and opacity keys keep their interpolation; a pasted stepped key no longer resets the curve before it.",
+      "Keys: a double click on a row keys the bone of that row.",
+      "Rainbow Stage: MOV export; a dot shows unsaved changes."
+    ],
+    "ru": [
+      "Export > Media: видео MOV с прозрачностью; Save frame сохраняет текущий кадр в прозрачный PNG.",
+      "Скопированные ключи цвета и прозрачности слота сохраняют интерполяцию; вставленный ключ Stepped не сбрасывает кривую перед ним.",
+      "Keys: двойной щелчок по строке ставит ключ кости этой строки.",
+      "Rainbow Stage: экспорт в MOV; точка показывает несохранённые изменения."
+    ]
+  },
+  {
     "date": "2026-12-23",
     "en": [
       "Smooth & clean and Reduce keys start from your keys: clean animations no longer gain keys.",
@@ -27,21 +42,6 @@
       "Graph: ключи Stepped длинным пунктиром, функции коротким; прозрачность меняется у всех выбранных слотов.",
       "Панели: без широких пустых полей слева; ряды кнопок переносятся.",
       "Повтор действия везде Ctrl+Shift+Z, в редакторе картинок тоже."
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "en": [
-      "Save writes an opened JSON back into the same JSON; what JSON cannot hold goes beside it, Rainbow asks first.",
-      "Delete or Backspace on a panel tab no longer closes the panel.",
-      "Export, Image, Reset size, bone Shape and Skin required work in Animate without switching to Setup.",
-      "Rainbow Stage: a mix plays both animations, as in Spine."
-    ],
-    "ru": [
-      "Save записывает открытый JSON обратно в тот же JSON; что в JSON не помещается, Rainbow сначала спросит.",
-      "Delete и Backspace на вкладке панели больше не закрывают панель.",
-      "Export, Image, Reset size, Shape кости и Skin required работают в Animate без перехода в Setup.",
-      "Rainbow Stage: в миксе играют обе анимации, как в Spine."
     ]
   }
 ]
